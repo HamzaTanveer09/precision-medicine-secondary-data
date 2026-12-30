@@ -1,0 +1,609 @@
+Donor_ID,Condition,Cell_Category,Gene,Mean_Log2_RPKM,donor_id,condition,Number_of_Cells
+Non T2D 1,non-diabetic,Delta_cell,SST,16.203589270418007,Non T2D 1,non-diabetic,5
+Non T2D 10,non-diabetic,Delta_cell,SST,17.980754600498212,Non T2D 10,non-diabetic,2
+Non T2D 11,non-diabetic,Delta_cell,SST,17.189295881389334,Non T2D 11,non-diabetic,1
+Non T2D 12,non-diabetic,Delta_cell,SST,16.669756873698446,Non T2D 12,non-diabetic,2
+Non T2D 2,non-diabetic,Delta_cell,SST,15.747544761443052,Non T2D 2,non-diabetic,2
+Non T2D 3,non-diabetic,Delta_cell,SST,17.300051265185786,Non T2D 3,non-diabetic,3
+Non T2D 5,non-diabetic,Delta_cell,SST,17.419369816162998,Non T2D 5,non-diabetic,5
+Non T2D 6,non-diabetic,Delta_cell,SST,17.073434033881714,Non T2D 6,non-diabetic,4
+Non T2D 8,non-diabetic,Delta_cell,SST,18.151411654556583,Non T2D 8,non-diabetic,3
+Non T2D 9,non-diabetic,Delta_cell,SST,17.04828409356879,Non T2D 9,non-diabetic,1
+T2D 1,T2D,Delta_cell,SST,17.075604730450713,T2D 1,T2D,4
+T2D 2,T2D,Delta_cell,SST,17.087140576492505,T2D 2,T2D,5
+T2D 3,T2D,Delta_cell,SST,15.690899757326418,T2D 3,T2D,4
+T2D 4,T2D,Delta_cell,SST,16.70799258852247,T2D 4,T2D,8
+T2D 5,T2D,Delta_cell,SST,17.836734675025976,T2D 5,T2D,1
+T2D 6,T2D,Delta_cell,SST,14.845555416296525,T2D 6,T2D,8
+Non T2D 1,non-diabetic,Delta_cell,HHEX,4.244775542169355,Non T2D 1,non-diabetic,5
+Non T2D 10,non-diabetic,Delta_cell,HHEX,0.0,Non T2D 10,non-diabetic,2
+Non T2D 11,non-diabetic,Delta_cell,HHEX,7.305727984875259,Non T2D 11,non-diabetic,1
+Non T2D 12,non-diabetic,Delta_cell,HHEX,4.1657993184167355,Non T2D 12,non-diabetic,2
+Non T2D 2,non-diabetic,Delta_cell,HHEX,3.765396282398932,Non T2D 2,non-diabetic,2
+Non T2D 3,non-diabetic,Delta_cell,HHEX,4.523803141360003,Non T2D 3,non-diabetic,3
+Non T2D 5,non-diabetic,Delta_cell,HHEX,2.67270821602828,Non T2D 5,non-diabetic,5
+Non T2D 6,non-diabetic,Delta_cell,HHEX,3.7015070557726735,Non T2D 6,non-diabetic,4
+Non T2D 8,non-diabetic,Delta_cell,HHEX,4.144022205877568,Non T2D 8,non-diabetic,3
+Non T2D 9,non-diabetic,Delta_cell,HHEX,4.1110981022797715,Non T2D 9,non-diabetic,1
+T2D 1,T2D,Delta_cell,HHEX,2.3652600240602433,T2D 1,T2D,4
+T2D 2,T2D,Delta_cell,HHEX,3.9408883091752798,T2D 2,T2D,5
+T2D 3,T2D,Delta_cell,HHEX,3.2784311692070727,T2D 3,T2D,4
+T2D 4,T2D,Delta_cell,HHEX,1.0475534614377373,T2D 4,T2D,8
+T2D 5,T2D,Delta_cell,HHEX,8.484658178014598,T2D 5,T2D,1
+T2D 6,T2D,Delta_cell,HHEX,3.0508520747082386,T2D 6,T2D,8
+Non T2D 1,non-diabetic,Delta_cell,RBP4,7.644854429506107,Non T2D 1,non-diabetic,5
+Non T2D 10,non-diabetic,Delta_cell,RBP4,9.419698185229077,Non T2D 10,non-diabetic,2
+Non T2D 11,non-diabetic,Delta_cell,RBP4,10.90946058535672,Non T2D 11,non-diabetic,1
+Non T2D 12,non-diabetic,Delta_cell,RBP4,8.365700631704978,Non T2D 12,non-diabetic,2
+Non T2D 2,non-diabetic,Delta_cell,RBP4,10.493116626924103,Non T2D 2,non-diabetic,2
+Non T2D 3,non-diabetic,Delta_cell,RBP4,10.986943827770261,Non T2D 3,non-diabetic,3
+Non T2D 5,non-diabetic,Delta_cell,RBP4,10.5622041720261,Non T2D 5,non-diabetic,5
+Non T2D 6,non-diabetic,Delta_cell,RBP4,11.614756307982999,Non T2D 6,non-diabetic,4
+Non T2D 8,non-diabetic,Delta_cell,RBP4,10.945243074161764,Non T2D 8,non-diabetic,3
+Non T2D 9,non-diabetic,Delta_cell,RBP4,7.963159656170161,Non T2D 9,non-diabetic,1
+T2D 1,T2D,Delta_cell,RBP4,10.033280656205847,T2D 1,T2D,4
+T2D 2,T2D,Delta_cell,RBP4,11.194466727141844,T2D 2,T2D,5
+T2D 3,T2D,Delta_cell,RBP4,9.146691136416283,T2D 3,T2D,4
+T2D 4,T2D,Delta_cell,RBP4,10.919377701966338,T2D 4,T2D,8
+T2D 5,T2D,Delta_cell,RBP4,12.057073404179553,T2D 5,T2D,1
+T2D 6,T2D,Delta_cell,RBP4,8.856212760524883,T2D 6,T2D,8
+Non T2D 1,non-diabetic,Delta_cell,GHSR,2.8853686652592625,Non T2D 1,non-diabetic,5
+Non T2D 10,non-diabetic,Delta_cell,GHSR,1.3143168170823485,Non T2D 10,non-diabetic,2
+Non T2D 11,non-diabetic,Delta_cell,GHSR,2.9412753668661087,Non T2D 11,non-diabetic,1
+Non T2D 12,non-diabetic,Delta_cell,GHSR,0.0,Non T2D 12,non-diabetic,2
+Non T2D 2,non-diabetic,Delta_cell,GHSR,0.0,Non T2D 2,non-diabetic,2
+Non T2D 3,non-diabetic,Delta_cell,GHSR,3.643340088532065,Non T2D 3,non-diabetic,3
+Non T2D 5,non-diabetic,Delta_cell,GHSR,2.8357990298927587,Non T2D 5,non-diabetic,5
+Non T2D 6,non-diabetic,Delta_cell,GHSR,1.5766803775252767,Non T2D 6,non-diabetic,4
+Non T2D 8,non-diabetic,Delta_cell,GHSR,3.6103246892927685,Non T2D 8,non-diabetic,3
+Non T2D 9,non-diabetic,Delta_cell,GHSR,0.0,Non T2D 9,non-diabetic,1
+T2D 1,T2D,Delta_cell,GHSR,1.4365298118514354,T2D 1,T2D,4
+T2D 2,T2D,Delta_cell,GHSR,2.1930898918105166,T2D 2,T2D,5
+T2D 3,T2D,Delta_cell,GHSR,0.6276012455316151,T2D 3,T2D,4
+T2D 4,T2D,Delta_cell,GHSR,0.12511718089240662,T2D 4,T2D,8
+T2D 5,T2D,Delta_cell,GHSR,5.8430944438316,T2D 5,T2D,1
+T2D 6,T2D,Delta_cell,GHSR,1.0495982936493227,T2D 6,T2D,8
+Non T2D 1,non-diabetic,Endocrine_general,CHGA,4.602001864296578,Non T2D 1,non-diabetic,5
+Non T2D 10,non-diabetic,Endocrine_general,CHGA,5.131583201082421,Non T2D 10,non-diabetic,2
+Non T2D 11,non-diabetic,Endocrine_general,CHGA,6.802328947993371,Non T2D 11,non-diabetic,1
+Non T2D 12,non-diabetic,Endocrine_general,CHGA,5.482511996864486,Non T2D 12,non-diabetic,2
+Non T2D 2,non-diabetic,Endocrine_general,CHGA,6.06787438128686,Non T2D 2,non-diabetic,2
+Non T2D 3,non-diabetic,Endocrine_general,CHGA,6.216218971187412,Non T2D 3,non-diabetic,3
+Non T2D 5,non-diabetic,Endocrine_general,CHGA,7.118283994565194,Non T2D 5,non-diabetic,5
+Non T2D 6,non-diabetic,Endocrine_general,CHGA,4.799499669920104,Non T2D 6,non-diabetic,4
+Non T2D 8,non-diabetic,Endocrine_general,CHGA,7.464309011051891,Non T2D 8,non-diabetic,3
+Non T2D 9,non-diabetic,Endocrine_general,CHGA,6.990484092998002,Non T2D 9,non-diabetic,1
+T2D 1,T2D,Endocrine_general,CHGA,2.152030864711085,T2D 1,T2D,4
+T2D 2,T2D,Endocrine_general,CHGA,4.192328062798423,T2D 2,T2D,5
+T2D 3,T2D,Endocrine_general,CHGA,3.7730369258705547,T2D 3,T2D,4
+T2D 4,T2D,Endocrine_general,CHGA,7.951373707694051,T2D 4,T2D,8
+T2D 5,T2D,Endocrine_general,CHGA,4.816809593667966,T2D 5,T2D,1
+T2D 6,T2D,Endocrine_general,CHGA,3.4807163554781027,T2D 6,T2D,8
+Non T2D 1,non-diabetic,Endocrine_general,CHGB,10.078744218498754,Non T2D 1,non-diabetic,5
+Non T2D 10,non-diabetic,Endocrine_general,CHGB,10.343924369113516,Non T2D 10,non-diabetic,2
+Non T2D 11,non-diabetic,Endocrine_general,CHGB,9.354617007421417,Non T2D 11,non-diabetic,1
+Non T2D 12,non-diabetic,Endocrine_general,CHGB,10.008958300008969,Non T2D 12,non-diabetic,2
+Non T2D 2,non-diabetic,Endocrine_general,CHGB,11.906961060925546,Non T2D 2,non-diabetic,2
+Non T2D 3,non-diabetic,Endocrine_general,CHGB,10.298364883851988,Non T2D 3,non-diabetic,3
+Non T2D 5,non-diabetic,Endocrine_general,CHGB,10.334083292996947,Non T2D 5,non-diabetic,5
+Non T2D 6,non-diabetic,Endocrine_general,CHGB,9.341387248317425,Non T2D 6,non-diabetic,4
+Non T2D 8,non-diabetic,Endocrine_general,CHGB,10.17612765327211,Non T2D 8,non-diabetic,3
+Non T2D 9,non-diabetic,Endocrine_general,CHGB,9.389126442086855,Non T2D 9,non-diabetic,1
+T2D 1,T2D,Endocrine_general,CHGB,10.076908399741612,T2D 1,T2D,4
+T2D 2,T2D,Endocrine_general,CHGB,10.616395805720256,T2D 2,T2D,5
+T2D 3,T2D,Endocrine_general,CHGB,8.502204385539086,T2D 3,T2D,4
+T2D 4,T2D,Endocrine_general,CHGB,11.246137825813287,T2D 4,T2D,8
+T2D 5,T2D,Endocrine_general,CHGB,9.581168940224593,T2D 5,T2D,1
+T2D 6,T2D,Endocrine_general,CHGB,7.700293674542433,T2D 6,T2D,8
+Non T2D 1,non-diabetic,Endocrine_general,ISL1,6.489026772569845,Non T2D 1,non-diabetic,5
+Non T2D 10,non-diabetic,Endocrine_general,ISL1,8.422356813294702,Non T2D 10,non-diabetic,2
+Non T2D 11,non-diabetic,Endocrine_general,ISL1,6.4584049726442245,Non T2D 11,non-diabetic,1
+Non T2D 12,non-diabetic,Endocrine_general,ISL1,6.6110642041990815,Non T2D 12,non-diabetic,2
+Non T2D 2,non-diabetic,Endocrine_general,ISL1,7.742337352431122,Non T2D 2,non-diabetic,2
+Non T2D 3,non-diabetic,Endocrine_general,ISL1,6.511147427413365,Non T2D 3,non-diabetic,3
+Non T2D 5,non-diabetic,Endocrine_general,ISL1,4.995003735053238,Non T2D 5,non-diabetic,5
+Non T2D 6,non-diabetic,Endocrine_general,ISL1,5.293445029102496,Non T2D 6,non-diabetic,4
+Non T2D 8,non-diabetic,Endocrine_general,ISL1,7.316205071813862,Non T2D 8,non-diabetic,3
+Non T2D 9,non-diabetic,Endocrine_general,ISL1,8.316727283932456,Non T2D 9,non-diabetic,1
+T2D 1,T2D,Endocrine_general,ISL1,4.752588093377382,T2D 1,T2D,4
+T2D 2,T2D,Endocrine_general,ISL1,5.963564756662003,T2D 2,T2D,5
+T2D 3,T2D,Endocrine_general,ISL1,4.657708554845473,T2D 3,T2D,4
+T2D 4,T2D,Endocrine_general,ISL1,6.025719411855876,T2D 4,T2D,8
+T2D 5,T2D,Endocrine_general,ISL1,8.144945223936306,T2D 5,T2D,1
+T2D 6,T2D,Endocrine_general,ISL1,4.856467702420902,T2D 6,T2D,8
+Non T2D 1,non-diabetic,Endocrine_general,PAX6,5.85773549882066,Non T2D 1,non-diabetic,5
+Non T2D 10,non-diabetic,Endocrine_general,PAX6,2.8370180529573426,Non T2D 10,non-diabetic,2
+Non T2D 11,non-diabetic,Endocrine_general,PAX6,5.512122568683952,Non T2D 11,non-diabetic,1
+Non T2D 12,non-diabetic,Endocrine_general,PAX6,3.128473240116516,Non T2D 12,non-diabetic,2
+Non T2D 2,non-diabetic,Endocrine_general,PAX6,7.036937459541404,Non T2D 2,non-diabetic,2
+Non T2D 3,non-diabetic,Endocrine_general,PAX6,4.994415498540184,Non T2D 3,non-diabetic,3
+Non T2D 5,non-diabetic,Endocrine_general,PAX6,2.3348447735210778,Non T2D 5,non-diabetic,5
+Non T2D 6,non-diabetic,Endocrine_general,PAX6,4.584665346316567,Non T2D 6,non-diabetic,4
+Non T2D 8,non-diabetic,Endocrine_general,PAX6,5.579483973205341,Non T2D 8,non-diabetic,3
+Non T2D 9,non-diabetic,Endocrine_general,PAX6,6.648304367603699,Non T2D 9,non-diabetic,1
+T2D 1,T2D,Endocrine_general,PAX6,3.321827558317087,T2D 1,T2D,4
+T2D 2,T2D,Endocrine_general,PAX6,3.494063792296943,T2D 2,T2D,5
+T2D 3,T2D,Endocrine_general,PAX6,0.311143728336378,T2D 3,T2D,4
+T2D 4,T2D,Endocrine_general,PAX6,3.2982206014141853,T2D 4,T2D,8
+T2D 5,T2D,Endocrine_general,PAX6,1.6079102345692646,T2D 5,T2D,1
+T2D 6,T2D,Endocrine_general,PAX6,3.3443251005201535,T2D 6,T2D,8
+Non T2D 1,non-diabetic,Beta_cell,INS,3.1630476391406983,Non T2D 1,non-diabetic,5
+Non T2D 10,non-diabetic,Beta_cell,INS,7.070469237360047,Non T2D 10,non-diabetic,2
+Non T2D 11,non-diabetic,Beta_cell,INS,9.206120842014819,Non T2D 11,non-diabetic,1
+Non T2D 12,non-diabetic,Beta_cell,INS,3.5431323091881146,Non T2D 12,non-diabetic,2
+Non T2D 2,non-diabetic,Beta_cell,INS,6.773035774673799,Non T2D 2,non-diabetic,2
+Non T2D 3,non-diabetic,Beta_cell,INS,6.877638802402817,Non T2D 3,non-diabetic,3
+Non T2D 5,non-diabetic,Beta_cell,INS,5.986913363941125,Non T2D 5,non-diabetic,5
+Non T2D 6,non-diabetic,Beta_cell,INS,6.154477144207797,Non T2D 6,non-diabetic,4
+Non T2D 8,non-diabetic,Beta_cell,INS,4.458469402817293,Non T2D 8,non-diabetic,3
+Non T2D 9,non-diabetic,Beta_cell,INS,3.0723630953194134,Non T2D 9,non-diabetic,1
+T2D 1,T2D,Beta_cell,INS,1.1431537567746068,T2D 1,T2D,4
+T2D 2,T2D,Beta_cell,INS,6.557836665987156,T2D 2,T2D,5
+T2D 3,T2D,Beta_cell,INS,5.77163691616012,T2D 3,T2D,4
+T2D 4,T2D,Beta_cell,INS,4.596884161213868,T2D 4,T2D,8
+T2D 5,T2D,Beta_cell,INS,9.579885925243934,T2D 5,T2D,1
+T2D 6,T2D,Beta_cell,INS,3.350134796008864,T2D 6,T2D,8
+Non T2D 1,non-diabetic,Beta_cell,IAPP,0.8400876568822857,Non T2D 1,non-diabetic,5
+Non T2D 10,non-diabetic,Beta_cell,IAPP,1.3511063762255997,Non T2D 10,non-diabetic,2
+Non T2D 11,non-diabetic,Beta_cell,IAPP,1.0316774964507602,Non T2D 11,non-diabetic,1
+Non T2D 12,non-diabetic,Beta_cell,IAPP,1.9848559998419324,Non T2D 12,non-diabetic,2
+Non T2D 2,non-diabetic,Beta_cell,IAPP,1.0478103313756002,Non T2D 2,non-diabetic,2
+Non T2D 3,non-diabetic,Beta_cell,IAPP,3.8577171803841686,Non T2D 3,non-diabetic,3
+Non T2D 5,non-diabetic,Beta_cell,IAPP,2.835498131022979,Non T2D 5,non-diabetic,5
+Non T2D 6,non-diabetic,Beta_cell,IAPP,3.3117958408076524,Non T2D 6,non-diabetic,4
+Non T2D 8,non-diabetic,Beta_cell,IAPP,0.8159355604575466,Non T2D 8,non-diabetic,3
+Non T2D 9,non-diabetic,Beta_cell,IAPP,2.5437433227610646,Non T2D 9,non-diabetic,1
+T2D 1,T2D,Beta_cell,IAPP,0.9681007749862424,T2D 1,T2D,4
+T2D 2,T2D,Beta_cell,IAPP,1.8653120476411928,T2D 2,T2D,5
+T2D 3,T2D,Beta_cell,IAPP,4.219656120061698,T2D 3,T2D,4
+T2D 4,T2D,Beta_cell,IAPP,1.7492399536068939,T2D 4,T2D,8
+T2D 5,T2D,Beta_cell,IAPP,0.0,T2D 5,T2D,1
+T2D 6,T2D,Beta_cell,IAPP,0.7964603103797933,T2D 6,T2D,8
+Non T2D 1,non-diabetic,Beta_cell,PCSK1,5.895888753159579,Non T2D 1,non-diabetic,5
+Non T2D 10,non-diabetic,Beta_cell,PCSK1,7.59257237426263,Non T2D 10,non-diabetic,2
+Non T2D 11,non-diabetic,Beta_cell,PCSK1,6.695460774641716,Non T2D 11,non-diabetic,1
+Non T2D 12,non-diabetic,Beta_cell,PCSK1,5.6309318703959725,Non T2D 12,non-diabetic,2
+Non T2D 2,non-diabetic,Beta_cell,PCSK1,7.601079438253318,Non T2D 2,non-diabetic,2
+Non T2D 3,non-diabetic,Beta_cell,PCSK1,6.944052583121924,Non T2D 3,non-diabetic,3
+Non T2D 5,non-diabetic,Beta_cell,PCSK1,3.1657914444188626,Non T2D 5,non-diabetic,5
+Non T2D 6,non-diabetic,Beta_cell,PCSK1,6.315551758339658,Non T2D 6,non-diabetic,4
+Non T2D 8,non-diabetic,Beta_cell,PCSK1,6.919274727690791,Non T2D 8,non-diabetic,3
+Non T2D 9,non-diabetic,Beta_cell,PCSK1,6.548720203541261,Non T2D 9,non-diabetic,1
+T2D 1,T2D,Beta_cell,PCSK1,5.600279701725909,T2D 1,T2D,4
+T2D 2,T2D,Beta_cell,PCSK1,4.736344306096306,T2D 2,T2D,5
+T2D 3,T2D,Beta_cell,PCSK1,4.599706948900779,T2D 3,T2D,4
+T2D 4,T2D,Beta_cell,PCSK1,6.891971152618487,T2D 4,T2D,8
+T2D 5,T2D,Beta_cell,PCSK1,7.4270957425338295,T2D 5,T2D,1
+T2D 6,T2D,Beta_cell,PCSK1,3.56456477763321,T2D 6,T2D,8
+Non T2D 1,non-diabetic,Beta_cell,ABCC8,6.153663729444959,Non T2D 1,non-diabetic,5
+Non T2D 10,non-diabetic,Beta_cell,ABCC8,7.470186689400936,Non T2D 10,non-diabetic,2
+Non T2D 11,non-diabetic,Beta_cell,ABCC8,5.400015267824035,Non T2D 11,non-diabetic,1
+Non T2D 12,non-diabetic,Beta_cell,ABCC8,5.612117149242964,Non T2D 12,non-diabetic,2
+Non T2D 2,non-diabetic,Beta_cell,ABCC8,4.3931124613281956,Non T2D 2,non-diabetic,2
+Non T2D 3,non-diabetic,Beta_cell,ABCC8,5.519983208837495,Non T2D 3,non-diabetic,3
+Non T2D 5,non-diabetic,Beta_cell,ABCC8,4.367667563085684,Non T2D 5,non-diabetic,5
+Non T2D 6,non-diabetic,Beta_cell,ABCC8,6.833054471272023,Non T2D 6,non-diabetic,4
+Non T2D 8,non-diabetic,Beta_cell,ABCC8,5.8925763999012375,Non T2D 8,non-diabetic,3
+Non T2D 9,non-diabetic,Beta_cell,ABCC8,5.84639803577357,Non T2D 9,non-diabetic,1
+T2D 1,T2D,Beta_cell,ABCC8,2.2735742600402333,T2D 1,T2D,4
+T2D 2,T2D,Beta_cell,ABCC8,6.085787663188751,T2D 2,T2D,5
+T2D 3,T2D,Beta_cell,ABCC8,3.6854435228646034,T2D 3,T2D,4
+T2D 4,T2D,Beta_cell,ABCC8,2.9069737865684586,T2D 4,T2D,8
+T2D 5,T2D,Beta_cell,ABCC8,7.238169685091625,T2D 5,T2D,1
+T2D 6,T2D,Beta_cell,ABCC8,2.405086477094711,T2D 6,T2D,8
+Non T2D 1,non-diabetic,Alpha_cell,GCG,10.124527897840483,Non T2D 1,non-diabetic,5
+Non T2D 10,non-diabetic,Alpha_cell,GCG,7.246766707420695,Non T2D 10,non-diabetic,2
+Non T2D 11,non-diabetic,Alpha_cell,GCG,12.60990987546628,Non T2D 11,non-diabetic,1
+Non T2D 12,non-diabetic,Alpha_cell,GCG,8.301279956414264,Non T2D 12,non-diabetic,2
+Non T2D 2,non-diabetic,Alpha_cell,GCG,2.196124360689574,Non T2D 2,non-diabetic,2
+Non T2D 3,non-diabetic,Alpha_cell,GCG,8.581403372735311,Non T2D 3,non-diabetic,3
+Non T2D 5,non-diabetic,Alpha_cell,GCG,6.13238923672569,Non T2D 5,non-diabetic,5
+Non T2D 6,non-diabetic,Alpha_cell,GCG,7.938578419684427,Non T2D 6,non-diabetic,4
+Non T2D 8,non-diabetic,Alpha_cell,GCG,5.624248589315097,Non T2D 8,non-diabetic,3
+Non T2D 9,non-diabetic,Alpha_cell,GCG,7.997239333188967,Non T2D 9,non-diabetic,1
+T2D 1,T2D,Alpha_cell,GCG,7.7812016672116995,T2D 1,T2D,4
+T2D 2,T2D,Alpha_cell,GCG,9.186078046658787,T2D 2,T2D,5
+T2D 3,T2D,Alpha_cell,GCG,5.685487834551587,T2D 3,T2D,4
+T2D 4,T2D,Alpha_cell,GCG,7.059753875538121,T2D 4,T2D,8
+T2D 5,T2D,Alpha_cell,GCG,10.303004748520127,T2D 5,T2D,1
+T2D 6,T2D,Alpha_cell,GCG,8.35236083463229,T2D 6,T2D,8
+Non T2D 1,non-diabetic,Alpha_cell,ARX,0.3823996603398701,Non T2D 1,non-diabetic,5
+Non T2D 10,non-diabetic,Alpha_cell,ARX,0.0,Non T2D 10,non-diabetic,2
+Non T2D 11,non-diabetic,Alpha_cell,ARX,0.0,Non T2D 11,non-diabetic,1
+Non T2D 12,non-diabetic,Alpha_cell,ARX,1.5025652339268651,Non T2D 12,non-diabetic,2
+Non T2D 2,non-diabetic,Alpha_cell,ARX,0.0,Non T2D 2,non-diabetic,2
+Non T2D 3,non-diabetic,Alpha_cell,ARX,0.30119273844398026,Non T2D 3,non-diabetic,3
+Non T2D 5,non-diabetic,Alpha_cell,ARX,0.0,Non T2D 5,non-diabetic,5
+Non T2D 6,non-diabetic,Alpha_cell,ARX,0.0,Non T2D 6,non-diabetic,4
+Non T2D 8,non-diabetic,Alpha_cell,ARX,0.0,Non T2D 8,non-diabetic,3
+Non T2D 9,non-diabetic,Alpha_cell,ARX,0.0,Non T2D 9,non-diabetic,1
+T2D 1,T2D,Alpha_cell,ARX,0.0,T2D 1,T2D,4
+T2D 2,T2D,Alpha_cell,ARX,0.0,T2D 2,T2D,5
+T2D 3,T2D,Alpha_cell,ARX,0.0,T2D 3,T2D,4
+T2D 4,T2D,Alpha_cell,ARX,0.0,T2D 4,T2D,8
+T2D 5,T2D,Alpha_cell,ARX,0.0,T2D 5,T2D,1
+T2D 6,T2D,Alpha_cell,ARX,0.0,T2D 6,T2D,8
+Non T2D 1,non-diabetic,Alpha_cell,MAFB,5.040058648163873,Non T2D 1,non-diabetic,5
+Non T2D 10,non-diabetic,Alpha_cell,MAFB,0.2788888356974629,Non T2D 10,non-diabetic,2
+Non T2D 11,non-diabetic,Alpha_cell,MAFB,3.93483727449944,Non T2D 11,non-diabetic,1
+Non T2D 12,non-diabetic,Alpha_cell,MAFB,6.946778210182656,Non T2D 12,non-diabetic,2
+Non T2D 2,non-diabetic,Alpha_cell,MAFB,5.386716917430556,Non T2D 2,non-diabetic,2
+Non T2D 3,non-diabetic,Alpha_cell,MAFB,4.192196599828563,Non T2D 3,non-diabetic,3
+Non T2D 5,non-diabetic,Alpha_cell,MAFB,1.4163203529517072,Non T2D 5,non-diabetic,5
+Non T2D 6,non-diabetic,Alpha_cell,MAFB,3.1449707390984063,Non T2D 6,non-diabetic,4
+Non T2D 8,non-diabetic,Alpha_cell,MAFB,5.050285363514587,Non T2D 8,non-diabetic,3
+Non T2D 9,non-diabetic,Alpha_cell,MAFB,7.737514390151802,Non T2D 9,non-diabetic,1
+T2D 1,T2D,Alpha_cell,MAFB,3.8596424657597033,T2D 1,T2D,4
+T2D 2,T2D,Alpha_cell,MAFB,3.8390187030575,T2D 2,T2D,5
+T2D 3,T2D,Alpha_cell,MAFB,1.1441424540521032,T2D 3,T2D,4
+T2D 4,T2D,Alpha_cell,MAFB,1.6354999525416452,T2D 4,T2D,8
+T2D 5,T2D,Alpha_cell,MAFB,0.0,T2D 5,T2D,1
+T2D 6,T2D,Alpha_cell,MAFB,0.8686166965308478,T2D 6,T2D,8
+Non T2D 1,non-diabetic,Fibroblast_stromal,COL1A1,0.0,Non T2D 1,non-diabetic,5
+Non T2D 10,non-diabetic,Fibroblast_stromal,COL1A1,0.0,Non T2D 10,non-diabetic,2
+Non T2D 11,non-diabetic,Fibroblast_stromal,COL1A1,0.0,Non T2D 11,non-diabetic,1
+Non T2D 12,non-diabetic,Fibroblast_stromal,COL1A1,0.1154089209305416,Non T2D 12,non-diabetic,2
+Non T2D 2,non-diabetic,Fibroblast_stromal,COL1A1,0.0,Non T2D 2,non-diabetic,2
+Non T2D 3,non-diabetic,Fibroblast_stromal,COL1A1,0.0,Non T2D 3,non-diabetic,3
+Non T2D 5,non-diabetic,Fibroblast_stromal,COL1A1,0.1849416016657741,Non T2D 5,non-diabetic,5
+Non T2D 6,non-diabetic,Fibroblast_stromal,COL1A1,0.27137316054111715,Non T2D 6,non-diabetic,4
+Non T2D 8,non-diabetic,Fibroblast_stromal,COL1A1,0.0,Non T2D 8,non-diabetic,3
+Non T2D 9,non-diabetic,Fibroblast_stromal,COL1A1,0.0,Non T2D 9,non-diabetic,1
+T2D 1,T2D,Fibroblast_stromal,COL1A1,1.1569483956706204,T2D 1,T2D,4
+T2D 2,T2D,Fibroblast_stromal,COL1A1,0.0,T2D 2,T2D,5
+T2D 3,T2D,Fibroblast_stromal,COL1A1,2.366112630185454,T2D 3,T2D,4
+T2D 4,T2D,Fibroblast_stromal,COL1A1,1.4579482041219773,T2D 4,T2D,8
+T2D 5,T2D,Fibroblast_stromal,COL1A1,0.0,T2D 5,T2D,1
+T2D 6,T2D,Fibroblast_stromal,COL1A1,1.3390952660666577,T2D 6,T2D,8
+Non T2D 1,non-diabetic,Fibroblast_stromal,COL1A2,0.0,Non T2D 1,non-diabetic,5
+Non T2D 10,non-diabetic,Fibroblast_stromal,COL1A2,0.0,Non T2D 10,non-diabetic,2
+Non T2D 11,non-diabetic,Fibroblast_stromal,COL1A2,0.0,Non T2D 11,non-diabetic,1
+Non T2D 12,non-diabetic,Fibroblast_stromal,COL1A2,0.0,Non T2D 12,non-diabetic,2
+Non T2D 2,non-diabetic,Fibroblast_stromal,COL1A2,0.0,Non T2D 2,non-diabetic,2
+Non T2D 3,non-diabetic,Fibroblast_stromal,COL1A2,0.0,Non T2D 3,non-diabetic,3
+Non T2D 5,non-diabetic,Fibroblast_stromal,COL1A2,0.16404804874697054,Non T2D 5,non-diabetic,5
+Non T2D 6,non-diabetic,Fibroblast_stromal,COL1A2,0.0,Non T2D 6,non-diabetic,4
+Non T2D 8,non-diabetic,Fibroblast_stromal,COL1A2,0.0,Non T2D 8,non-diabetic,3
+Non T2D 9,non-diabetic,Fibroblast_stromal,COL1A2,0.0,Non T2D 9,non-diabetic,1
+T2D 1,T2D,Fibroblast_stromal,COL1A2,1.7572389630635203,T2D 1,T2D,4
+T2D 2,T2D,Fibroblast_stromal,COL1A2,0.0,T2D 2,T2D,5
+T2D 3,T2D,Fibroblast_stromal,COL1A2,2.41467840651645,T2D 3,T2D,4
+T2D 4,T2D,Fibroblast_stromal,COL1A2,1.1493862902615501,T2D 4,T2D,8
+T2D 5,T2D,Fibroblast_stromal,COL1A2,0.26447638000770035,T2D 5,T2D,1
+T2D 6,T2D,Fibroblast_stromal,COL1A2,1.057591847945901,T2D 6,T2D,8
+Non T2D 1,non-diabetic,Fibroblast_stromal,COL3A1,0.0,Non T2D 1,non-diabetic,5
+Non T2D 10,non-diabetic,Fibroblast_stromal,COL3A1,0.0,Non T2D 10,non-diabetic,2
+Non T2D 11,non-diabetic,Fibroblast_stromal,COL3A1,0.0,Non T2D 11,non-diabetic,1
+Non T2D 12,non-diabetic,Fibroblast_stromal,COL3A1,0.0,Non T2D 12,non-diabetic,2
+Non T2D 2,non-diabetic,Fibroblast_stromal,COL3A1,0.0,Non T2D 2,non-diabetic,2
+Non T2D 3,non-diabetic,Fibroblast_stromal,COL3A1,0.0505330274231322,Non T2D 3,non-diabetic,3
+Non T2D 5,non-diabetic,Fibroblast_stromal,COL3A1,0.12853016426829428,Non T2D 5,non-diabetic,5
+Non T2D 6,non-diabetic,Fibroblast_stromal,COL3A1,0.07781764787166033,Non T2D 6,non-diabetic,4
+Non T2D 8,non-diabetic,Fibroblast_stromal,COL3A1,0.0,Non T2D 8,non-diabetic,3
+Non T2D 9,non-diabetic,Fibroblast_stromal,COL3A1,0.0,Non T2D 9,non-diabetic,1
+T2D 1,T2D,Fibroblast_stromal,COL3A1,1.787934521650985,T2D 1,T2D,4
+T2D 2,T2D,Fibroblast_stromal,COL3A1,0.0,T2D 2,T2D,5
+T2D 3,T2D,Fibroblast_stromal,COL3A1,1.3861491657110403,T2D 3,T2D,4
+T2D 4,T2D,Fibroblast_stromal,COL3A1,1.0745383043141714,T2D 4,T2D,8
+T2D 5,T2D,Fibroblast_stromal,COL3A1,3.42213879177427,T2D 5,T2D,1
+T2D 6,T2D,Fibroblast_stromal,COL3A1,1.044320845247999,T2D 6,T2D,8
+Non T2D 1,non-diabetic,Fibroblast_stromal,COL5A1,0.0,Non T2D 1,non-diabetic,5
+Non T2D 10,non-diabetic,Fibroblast_stromal,COL5A1,0.0,Non T2D 10,non-diabetic,2
+Non T2D 11,non-diabetic,Fibroblast_stromal,COL5A1,0.0,Non T2D 11,non-diabetic,1
+Non T2D 12,non-diabetic,Fibroblast_stromal,COL5A1,0.0,Non T2D 12,non-diabetic,2
+Non T2D 2,non-diabetic,Fibroblast_stromal,COL5A1,0.0,Non T2D 2,non-diabetic,2
+Non T2D 3,non-diabetic,Fibroblast_stromal,COL5A1,0.0,Non T2D 3,non-diabetic,3
+Non T2D 5,non-diabetic,Fibroblast_stromal,COL5A1,0.0,Non T2D 5,non-diabetic,5
+Non T2D 6,non-diabetic,Fibroblast_stromal,COL5A1,0.0,Non T2D 6,non-diabetic,4
+Non T2D 8,non-diabetic,Fibroblast_stromal,COL5A1,0.0,Non T2D 8,non-diabetic,3
+Non T2D 9,non-diabetic,Fibroblast_stromal,COL5A1,0.0,Non T2D 9,non-diabetic,1
+T2D 1,T2D,Fibroblast_stromal,COL5A1,0.1269296349979203,T2D 1,T2D,4
+T2D 2,T2D,Fibroblast_stromal,COL5A1,0.0,T2D 2,T2D,5
+T2D 3,T2D,Fibroblast_stromal,COL5A1,1.4555027925577693,T2D 3,T2D,4
+T2D 4,T2D,Fibroblast_stromal,COL5A1,0.34495030842097607,T2D 4,T2D,8
+T2D 5,T2D,Fibroblast_stromal,COL5A1,0.17376706773670667,T2D 5,T2D,1
+T2D 6,T2D,Fibroblast_stromal,COL5A1,0.5631649157994706,T2D 6,T2D,8
+Non T2D 1,non-diabetic,Fibroblast_stromal,DCN,0.0,Non T2D 1,non-diabetic,5
+Non T2D 10,non-diabetic,Fibroblast_stromal,DCN,0.0,Non T2D 10,non-diabetic,2
+Non T2D 11,non-diabetic,Fibroblast_stromal,DCN,0.0,Non T2D 11,non-diabetic,1
+Non T2D 12,non-diabetic,Fibroblast_stromal,DCN,0.0,Non T2D 12,non-diabetic,2
+Non T2D 2,non-diabetic,Fibroblast_stromal,DCN,0.0,Non T2D 2,non-diabetic,2
+Non T2D 3,non-diabetic,Fibroblast_stromal,DCN,0.0,Non T2D 3,non-diabetic,3
+Non T2D 5,non-diabetic,Fibroblast_stromal,DCN,0.12671414135158693,Non T2D 5,non-diabetic,5
+Non T2D 6,non-diabetic,Fibroblast_stromal,DCN,0.0,Non T2D 6,non-diabetic,4
+Non T2D 8,non-diabetic,Fibroblast_stromal,DCN,0.0,Non T2D 8,non-diabetic,3
+Non T2D 9,non-diabetic,Fibroblast_stromal,DCN,0.0,Non T2D 9,non-diabetic,1
+T2D 1,T2D,Fibroblast_stromal,DCN,1.5943854966873454,T2D 1,T2D,4
+T2D 2,T2D,Fibroblast_stromal,DCN,0.0,T2D 2,T2D,5
+T2D 3,T2D,Fibroblast_stromal,DCN,0.0,T2D 3,T2D,4
+T2D 4,T2D,Fibroblast_stromal,DCN,0.918589027817679,T2D 4,T2D,8
+T2D 5,T2D,Fibroblast_stromal,DCN,0.0,T2D 5,T2D,1
+T2D 6,T2D,Fibroblast_stromal,DCN,0.8736994319334276,T2D 6,T2D,8
+Non T2D 1,non-diabetic,Fibroblast_stromal,LUM,0.0,Non T2D 1,non-diabetic,5
+Non T2D 10,non-diabetic,Fibroblast_stromal,LUM,0.0,Non T2D 10,non-diabetic,2
+Non T2D 11,non-diabetic,Fibroblast_stromal,LUM,0.0,Non T2D 11,non-diabetic,1
+Non T2D 12,non-diabetic,Fibroblast_stromal,LUM,0.0,Non T2D 12,non-diabetic,2
+Non T2D 2,non-diabetic,Fibroblast_stromal,LUM,0.0,Non T2D 2,non-diabetic,2
+Non T2D 3,non-diabetic,Fibroblast_stromal,LUM,0.0,Non T2D 3,non-diabetic,3
+Non T2D 5,non-diabetic,Fibroblast_stromal,LUM,0.33523579229747463,Non T2D 5,non-diabetic,5
+Non T2D 6,non-diabetic,Fibroblast_stromal,LUM,0.0,Non T2D 6,non-diabetic,4
+Non T2D 8,non-diabetic,Fibroblast_stromal,LUM,0.0,Non T2D 8,non-diabetic,3
+Non T2D 9,non-diabetic,Fibroblast_stromal,LUM,0.0,Non T2D 9,non-diabetic,1
+T2D 1,T2D,Fibroblast_stromal,LUM,2.408579114181027,T2D 1,T2D,4
+T2D 2,T2D,Fibroblast_stromal,LUM,0.0,T2D 2,T2D,5
+T2D 3,T2D,Fibroblast_stromal,LUM,0.0,T2D 3,T2D,4
+T2D 4,T2D,Fibroblast_stromal,LUM,0.6932387120833754,T2D 4,T2D,8
+T2D 5,T2D,Fibroblast_stromal,LUM,0.0,T2D 5,T2D,1
+T2D 6,T2D,Fibroblast_stromal,LUM,1.1609851095612744,T2D 6,T2D,8
+Non T2D 1,non-diabetic,Fibroblast_stromal,PDGFRA,0.0,Non T2D 1,non-diabetic,5
+Non T2D 10,non-diabetic,Fibroblast_stromal,PDGFRA,0.0,Non T2D 10,non-diabetic,2
+Non T2D 11,non-diabetic,Fibroblast_stromal,PDGFRA,0.0,Non T2D 11,non-diabetic,1
+Non T2D 12,non-diabetic,Fibroblast_stromal,PDGFRA,0.0,Non T2D 12,non-diabetic,2
+Non T2D 2,non-diabetic,Fibroblast_stromal,PDGFRA,0.0,Non T2D 2,non-diabetic,2
+Non T2D 3,non-diabetic,Fibroblast_stromal,PDGFRA,0.0,Non T2D 3,non-diabetic,3
+Non T2D 5,non-diabetic,Fibroblast_stromal,PDGFRA,0.0,Non T2D 5,non-diabetic,5
+Non T2D 6,non-diabetic,Fibroblast_stromal,PDGFRA,0.0,Non T2D 6,non-diabetic,4
+Non T2D 8,non-diabetic,Fibroblast_stromal,PDGFRA,0.0,Non T2D 8,non-diabetic,3
+Non T2D 9,non-diabetic,Fibroblast_stromal,PDGFRA,0.0,Non T2D 9,non-diabetic,1
+T2D 1,T2D,Fibroblast_stromal,PDGFRA,0.27031786138647107,T2D 1,T2D,4
+T2D 2,T2D,Fibroblast_stromal,PDGFRA,0.0,T2D 2,T2D,5
+T2D 3,T2D,Fibroblast_stromal,PDGFRA,1.1700993756385474,T2D 3,T2D,4
+T2D 4,T2D,Fibroblast_stromal,PDGFRA,0.0,T2D 4,T2D,8
+T2D 5,T2D,Fibroblast_stromal,PDGFRA,0.0,T2D 5,T2D,1
+T2D 6,T2D,Fibroblast_stromal,PDGFRA,0.0,T2D 6,T2D,8
+Non T2D 1,non-diabetic,Fibroblast_stromal,PDGFRB,0.0,Non T2D 1,non-diabetic,5
+Non T2D 10,non-diabetic,Fibroblast_stromal,PDGFRB,0.0,Non T2D 10,non-diabetic,2
+Non T2D 11,non-diabetic,Fibroblast_stromal,PDGFRB,0.0,Non T2D 11,non-diabetic,1
+Non T2D 12,non-diabetic,Fibroblast_stromal,PDGFRB,0.0,Non T2D 12,non-diabetic,2
+Non T2D 2,non-diabetic,Fibroblast_stromal,PDGFRB,0.0,Non T2D 2,non-diabetic,2
+Non T2D 3,non-diabetic,Fibroblast_stromal,PDGFRB,0.0,Non T2D 3,non-diabetic,3
+Non T2D 5,non-diabetic,Fibroblast_stromal,PDGFRB,0.0,Non T2D 5,non-diabetic,5
+Non T2D 6,non-diabetic,Fibroblast_stromal,PDGFRB,0.0,Non T2D 6,non-diabetic,4
+Non T2D 8,non-diabetic,Fibroblast_stromal,PDGFRB,0.0,Non T2D 8,non-diabetic,3
+Non T2D 9,non-diabetic,Fibroblast_stromal,PDGFRB,0.0,Non T2D 9,non-diabetic,1
+T2D 1,T2D,Fibroblast_stromal,PDGFRB,1.1003973778437728,T2D 1,T2D,4
+T2D 2,T2D,Fibroblast_stromal,PDGFRB,0.0,T2D 2,T2D,5
+T2D 3,T2D,Fibroblast_stromal,PDGFRB,1.6338464526262386,T2D 3,T2D,4
+T2D 4,T2D,Fibroblast_stromal,PDGFRB,0.7132258171152607,T2D 4,T2D,8
+T2D 5,T2D,Fibroblast_stromal,PDGFRB,0.0,T2D 5,T2D,1
+T2D 6,T2D,Fibroblast_stromal,PDGFRB,0.8715683461281162,T2D 6,T2D,8
+Non T2D 1,non-diabetic,Endothelial,PECAM1,0.0,Non T2D 1,non-diabetic,5
+Non T2D 10,non-diabetic,Endothelial,PECAM1,0.0,Non T2D 10,non-diabetic,2
+Non T2D 11,non-diabetic,Endothelial,PECAM1,0.0,Non T2D 11,non-diabetic,1
+Non T2D 12,non-diabetic,Endothelial,PECAM1,0.0,Non T2D 12,non-diabetic,2
+Non T2D 2,non-diabetic,Endothelial,PECAM1,0.0,Non T2D 2,non-diabetic,2
+Non T2D 3,non-diabetic,Endothelial,PECAM1,0.0,Non T2D 3,non-diabetic,3
+Non T2D 5,non-diabetic,Endothelial,PECAM1,0.0,Non T2D 5,non-diabetic,5
+Non T2D 6,non-diabetic,Endothelial,PECAM1,0.04996911670914511,Non T2D 6,non-diabetic,4
+Non T2D 8,non-diabetic,Endothelial,PECAM1,1.3486091195448269,Non T2D 8,non-diabetic,3
+Non T2D 9,non-diabetic,Endothelial,PECAM1,0.0,Non T2D 9,non-diabetic,1
+T2D 1,T2D,Endothelial,PECAM1,0.0,T2D 1,T2D,4
+T2D 2,T2D,Endothelial,PECAM1,0.0,T2D 2,T2D,5
+T2D 3,T2D,Endothelial,PECAM1,0.0,T2D 3,T2D,4
+T2D 4,T2D,Endothelial,PECAM1,0.06071699287365074,T2D 4,T2D,8
+T2D 5,T2D,Endothelial,PECAM1,0.0,T2D 5,T2D,1
+T2D 6,T2D,Endothelial,PECAM1,1.0954194748873813,T2D 6,T2D,8
+Non T2D 1,non-diabetic,Endothelial,VWF,0.0,Non T2D 1,non-diabetic,5
+Non T2D 10,non-diabetic,Endothelial,VWF,0.0,Non T2D 10,non-diabetic,2
+Non T2D 11,non-diabetic,Endothelial,VWF,0.0,Non T2D 11,non-diabetic,1
+Non T2D 12,non-diabetic,Endothelial,VWF,0.0,Non T2D 12,non-diabetic,2
+Non T2D 2,non-diabetic,Endothelial,VWF,0.0,Non T2D 2,non-diabetic,2
+Non T2D 3,non-diabetic,Endothelial,VWF,0.0,Non T2D 3,non-diabetic,3
+Non T2D 5,non-diabetic,Endothelial,VWF,0.0,Non T2D 5,non-diabetic,5
+Non T2D 6,non-diabetic,Endothelial,VWF,0.01807791000560666,Non T2D 6,non-diabetic,4
+Non T2D 8,non-diabetic,Endothelial,VWF,0.0,Non T2D 8,non-diabetic,3
+Non T2D 9,non-diabetic,Endothelial,VWF,0.0,Non T2D 9,non-diabetic,1
+T2D 1,T2D,Endothelial,VWF,0.0,T2D 1,T2D,4
+T2D 2,T2D,Endothelial,VWF,0.0,T2D 2,T2D,5
+T2D 3,T2D,Endothelial,VWF,0.0,T2D 3,T2D,4
+T2D 4,T2D,Endothelial,VWF,0.380575493831221,T2D 4,T2D,8
+T2D 5,T2D,Endothelial,VWF,0.0,T2D 5,T2D,1
+T2D 6,T2D,Endothelial,VWF,0.6335741786546603,T2D 6,T2D,8
+Non T2D 1,non-diabetic,Endothelial,KDR,0.0,Non T2D 1,non-diabetic,5
+Non T2D 10,non-diabetic,Endothelial,KDR,0.0,Non T2D 10,non-diabetic,2
+Non T2D 11,non-diabetic,Endothelial,KDR,0.0,Non T2D 11,non-diabetic,1
+Non T2D 12,non-diabetic,Endothelial,KDR,0.0,Non T2D 12,non-diabetic,2
+Non T2D 2,non-diabetic,Endothelial,KDR,0.10244596241861699,Non T2D 2,non-diabetic,2
+Non T2D 3,non-diabetic,Endothelial,KDR,0.0,Non T2D 3,non-diabetic,3
+Non T2D 5,non-diabetic,Endothelial,KDR,0.0,Non T2D 5,non-diabetic,5
+Non T2D 6,non-diabetic,Endothelial,KDR,0.026084164953683882,Non T2D 6,non-diabetic,4
+Non T2D 8,non-diabetic,Endothelial,KDR,0.0,Non T2D 8,non-diabetic,3
+Non T2D 9,non-diabetic,Endothelial,KDR,0.0,Non T2D 9,non-diabetic,1
+T2D 1,T2D,Endothelial,KDR,0.0,T2D 1,T2D,4
+T2D 2,T2D,Endothelial,KDR,0.0,T2D 2,T2D,5
+T2D 3,T2D,Endothelial,KDR,0.0,T2D 3,T2D,4
+T2D 4,T2D,Endothelial,KDR,0.0,T2D 4,T2D,8
+T2D 5,T2D,Endothelial,KDR,0.0,T2D 5,T2D,1
+T2D 6,T2D,Endothelial,KDR,0.30472670602348817,T2D 6,T2D,8
+Non T2D 1,non-diabetic,Endothelial,EMCN,0.0,Non T2D 1,non-diabetic,5
+Non T2D 10,non-diabetic,Endothelial,EMCN,0.0,Non T2D 10,non-diabetic,2
+Non T2D 11,non-diabetic,Endothelial,EMCN,0.0,Non T2D 11,non-diabetic,1
+Non T2D 12,non-diabetic,Endothelial,EMCN,0.0,Non T2D 12,non-diabetic,2
+Non T2D 2,non-diabetic,Endothelial,EMCN,0.0,Non T2D 2,non-diabetic,2
+Non T2D 3,non-diabetic,Endothelial,EMCN,0.0,Non T2D 3,non-diabetic,3
+Non T2D 5,non-diabetic,Endothelial,EMCN,0.0,Non T2D 5,non-diabetic,5
+Non T2D 6,non-diabetic,Endothelial,EMCN,0.035161948288710505,Non T2D 6,non-diabetic,4
+Non T2D 8,non-diabetic,Endothelial,EMCN,0.0,Non T2D 8,non-diabetic,3
+Non T2D 9,non-diabetic,Endothelial,EMCN,0.0,Non T2D 9,non-diabetic,1
+T2D 1,T2D,Endothelial,EMCN,0.0,T2D 1,T2D,4
+T2D 2,T2D,Endothelial,EMCN,0.0,T2D 2,T2D,5
+T2D 3,T2D,Endothelial,EMCN,0.0,T2D 3,T2D,4
+T2D 4,T2D,Endothelial,EMCN,0.0,T2D 4,T2D,8
+T2D 5,T2D,Endothelial,EMCN,0.0,T2D 5,T2D,1
+T2D 6,T2D,Endothelial,EMCN,0.0,T2D 6,T2D,8
+Non T2D 1,non-diabetic,Ductal,KRT19,4.95974241356855,Non T2D 1,non-diabetic,5
+Non T2D 10,non-diabetic,Ductal,KRT19,0.0,Non T2D 10,non-diabetic,2
+Non T2D 11,non-diabetic,Ductal,KRT19,0.0,Non T2D 11,non-diabetic,1
+Non T2D 12,non-diabetic,Ductal,KRT19,0.0,Non T2D 12,non-diabetic,2
+Non T2D 2,non-diabetic,Ductal,KRT19,2.9772040226249055,Non T2D 2,non-diabetic,2
+Non T2D 3,non-diabetic,Ductal,KRT19,0.70235057941209,Non T2D 3,non-diabetic,3
+Non T2D 5,non-diabetic,Ductal,KRT19,2.0512768095982006,Non T2D 5,non-diabetic,5
+Non T2D 6,non-diabetic,Ductal,KRT19,0.13386394985882294,Non T2D 6,non-diabetic,4
+Non T2D 8,non-diabetic,Ductal,KRT19,2.019629441124065,Non T2D 8,non-diabetic,3
+Non T2D 9,non-diabetic,Ductal,KRT19,0.0,Non T2D 9,non-diabetic,1
+T2D 1,T2D,Ductal,KRT19,0.18859361317812773,T2D 1,T2D,4
+T2D 2,T2D,Ductal,KRT19,0.8185971808820213,T2D 2,T2D,5
+T2D 3,T2D,Ductal,KRT19,4.091185385009888,T2D 3,T2D,4
+T2D 4,T2D,Ductal,KRT19,1.1169259579684019,T2D 4,T2D,8
+T2D 5,T2D,Ductal,KRT19,0.0,T2D 5,T2D,1
+T2D 6,T2D,Ductal,KRT19,1.1242651112028696,T2D 6,T2D,8
+Non T2D 1,non-diabetic,Ductal,KRT8,3.634929123720616,Non T2D 1,non-diabetic,5
+Non T2D 10,non-diabetic,Ductal,KRT8,3.651359480481603,Non T2D 10,non-diabetic,2
+Non T2D 11,non-diabetic,Ductal,KRT8,5.379776894435667,Non T2D 11,non-diabetic,1
+Non T2D 12,non-diabetic,Ductal,KRT8,2.6204876722028523,Non T2D 12,non-diabetic,2
+Non T2D 2,non-diabetic,Ductal,KRT8,3.3380239420858313,Non T2D 2,non-diabetic,2
+Non T2D 3,non-diabetic,Ductal,KRT8,4.415981936181187,Non T2D 3,non-diabetic,3
+Non T2D 5,non-diabetic,Ductal,KRT8,5.370613052486156,Non T2D 5,non-diabetic,5
+Non T2D 6,non-diabetic,Ductal,KRT8,2.3038578523010136,Non T2D 6,non-diabetic,4
+Non T2D 8,non-diabetic,Ductal,KRT8,6.191205334334367,Non T2D 8,non-diabetic,3
+Non T2D 9,non-diabetic,Ductal,KRT8,2.525743166662315,Non T2D 9,non-diabetic,1
+T2D 1,T2D,Ductal,KRT8,1.1196005945093184,T2D 1,T2D,4
+T2D 2,T2D,Ductal,KRT8,1.574725206958904,T2D 2,T2D,5
+T2D 3,T2D,Ductal,KRT8,2.689109371689718,T2D 3,T2D,4
+T2D 4,T2D,Ductal,KRT8,3.406143276638088,T2D 4,T2D,8
+T2D 5,T2D,Ductal,KRT8,0.0,T2D 5,T2D,1
+T2D 6,T2D,Ductal,KRT8,3.656347511038901,T2D 6,T2D,8
+Non T2D 1,non-diabetic,Ductal,KRT18,1.9733869351577191,Non T2D 1,non-diabetic,5
+Non T2D 10,non-diabetic,Ductal,KRT18,1.1648057948421524,Non T2D 10,non-diabetic,2
+Non T2D 11,non-diabetic,Ductal,KRT18,0.0,Non T2D 11,non-diabetic,1
+Non T2D 12,non-diabetic,Ductal,KRT18,3.967966159019572,Non T2D 12,non-diabetic,2
+Non T2D 2,non-diabetic,Ductal,KRT18,2.9871832017800464,Non T2D 2,non-diabetic,2
+Non T2D 3,non-diabetic,Ductal,KRT18,2.7158039987015647,Non T2D 3,non-diabetic,3
+Non T2D 5,non-diabetic,Ductal,KRT18,6.202475429389366,Non T2D 5,non-diabetic,5
+Non T2D 6,non-diabetic,Ductal,KRT18,4.091386972021176,Non T2D 6,non-diabetic,4
+Non T2D 8,non-diabetic,Ductal,KRT18,5.42901528549415,Non T2D 8,non-diabetic,3
+Non T2D 9,non-diabetic,Ductal,KRT18,2.035377574914072,Non T2D 9,non-diabetic,1
+T2D 1,T2D,Ductal,KRT18,4.773444820594832,T2D 1,T2D,4
+T2D 2,T2D,Ductal,KRT18,5.474973668313433,T2D 2,T2D,5
+T2D 3,T2D,Ductal,KRT18,2.7131982849910794,T2D 3,T2D,4
+T2D 4,T2D,Ductal,KRT18,4.20838376921401,T2D 4,T2D,8
+T2D 5,T2D,Ductal,KRT18,8.108884562876641,T2D 5,T2D,1
+T2D 6,T2D,Ductal,KRT18,1.3170265114513895,T2D 6,T2D,8
+Non T2D 1,non-diabetic,Ductal,SOX9,0.0,Non T2D 1,non-diabetic,5
+Non T2D 10,non-diabetic,Ductal,SOX9,0.0,Non T2D 10,non-diabetic,2
+Non T2D 11,non-diabetic,Ductal,SOX9,0.0,Non T2D 11,non-diabetic,1
+Non T2D 12,non-diabetic,Ductal,SOX9,0.0,Non T2D 12,non-diabetic,2
+Non T2D 2,non-diabetic,Ductal,SOX9,0.0,Non T2D 2,non-diabetic,2
+Non T2D 3,non-diabetic,Ductal,SOX9,1.0554646730403916,Non T2D 3,non-diabetic,3
+Non T2D 5,non-diabetic,Ductal,SOX9,0.18678129412571287,Non T2D 5,non-diabetic,5
+Non T2D 6,non-diabetic,Ductal,SOX9,4.848404236742997,Non T2D 6,non-diabetic,4
+Non T2D 8,non-diabetic,Ductal,SOX9,0.0,Non T2D 8,non-diabetic,3
+Non T2D 9,non-diabetic,Ductal,SOX9,0.0,Non T2D 9,non-diabetic,1
+T2D 1,T2D,Ductal,SOX9,0.0,T2D 1,T2D,4
+T2D 2,T2D,Ductal,SOX9,0.4379143141987619,T2D 2,T2D,5
+T2D 3,T2D,Ductal,SOX9,3.196564691146932,T2D 3,T2D,4
+T2D 4,T2D,Ductal,SOX9,1.07075810174962,T2D 4,T2D,8
+T2D 5,T2D,Ductal,SOX9,0.6355222414597538,T2D 5,T2D,1
+T2D 6,T2D,Ductal,SOX9,0.14406349354561285,T2D 6,T2D,8
+Non T2D 1,non-diabetic,Acinar,PRSS1,1.8669792246200605,Non T2D 1,non-diabetic,5
+Non T2D 10,non-diabetic,Acinar,PRSS1,5.10159975166275,Non T2D 10,non-diabetic,2
+Non T2D 11,non-diabetic,Acinar,PRSS1,5.721985045956588,Non T2D 11,non-diabetic,1
+Non T2D 12,non-diabetic,Acinar,PRSS1,0.0,Non T2D 12,non-diabetic,2
+Non T2D 2,non-diabetic,Acinar,PRSS1,0.0,Non T2D 2,non-diabetic,2
+Non T2D 3,non-diabetic,Acinar,PRSS1,0.0,Non T2D 3,non-diabetic,3
+Non T2D 5,non-diabetic,Acinar,PRSS1,0.0,Non T2D 5,non-diabetic,5
+Non T2D 6,non-diabetic,Acinar,PRSS1,0.722548434195624,Non T2D 6,non-diabetic,4
+Non T2D 8,non-diabetic,Acinar,PRSS1,1.8591201636476546,Non T2D 8,non-diabetic,3
+Non T2D 9,non-diabetic,Acinar,PRSS1,3.6649606255285843,Non T2D 9,non-diabetic,1
+T2D 1,T2D,Acinar,PRSS1,1.647682482063699,T2D 1,T2D,4
+T2D 2,T2D,Acinar,PRSS1,3.0331361750991306,T2D 2,T2D,5
+T2D 3,T2D,Acinar,PRSS1,3.8345585943482674,T2D 3,T2D,4
+T2D 4,T2D,Acinar,PRSS1,0.0,T2D 4,T2D,8
+T2D 5,T2D,Acinar,PRSS1,0.0,T2D 5,T2D,1
+T2D 6,T2D,Acinar,PRSS1,0.17487587330904963,T2D 6,T2D,8
+Non T2D 1,non-diabetic,Acinar,CPA1,0.6878554762375516,Non T2D 1,non-diabetic,5
+Non T2D 10,non-diabetic,Acinar,CPA1,1.9203752935406038,Non T2D 10,non-diabetic,2
+Non T2D 11,non-diabetic,Acinar,CPA1,0.0,Non T2D 11,non-diabetic,1
+Non T2D 12,non-diabetic,Acinar,CPA1,0.0,Non T2D 12,non-diabetic,2
+Non T2D 2,non-diabetic,Acinar,CPA1,0.0,Non T2D 2,non-diabetic,2
+Non T2D 3,non-diabetic,Acinar,CPA1,0.0,Non T2D 3,non-diabetic,3
+Non T2D 5,non-diabetic,Acinar,CPA1,0.0,Non T2D 5,non-diabetic,5
+Non T2D 6,non-diabetic,Acinar,CPA1,1.0750313670629155,Non T2D 6,non-diabetic,4
+Non T2D 8,non-diabetic,Acinar,CPA1,0.0,Non T2D 8,non-diabetic,3
+Non T2D 9,non-diabetic,Acinar,CPA1,0.0,Non T2D 9,non-diabetic,1
+T2D 1,T2D,Acinar,CPA1,0.45820997769347516,T2D 1,T2D,4
+T2D 2,T2D,Acinar,CPA1,1.5448341411103628,T2D 2,T2D,5
+T2D 3,T2D,Acinar,CPA1,2.1693189884391333,T2D 3,T2D,4
+T2D 4,T2D,Acinar,CPA1,0.07799505993983326,T2D 4,T2D,8
+T2D 5,T2D,Acinar,CPA1,0.0,T2D 5,T2D,1
+T2D 6,T2D,Acinar,CPA1,0.0,T2D 6,T2D,8
+Non T2D 1,non-diabetic,Acinar,REG1A,2.8933764319714683,Non T2D 1,non-diabetic,5
+Non T2D 10,non-diabetic,Acinar,REG1A,6.293089162802968,Non T2D 10,non-diabetic,2
+Non T2D 11,non-diabetic,Acinar,REG1A,7.022173591007713,Non T2D 11,non-diabetic,1
+Non T2D 12,non-diabetic,Acinar,REG1A,0.0,Non T2D 12,non-diabetic,2
+Non T2D 2,non-diabetic,Acinar,REG1A,2.8338344182108828,Non T2D 2,non-diabetic,2
+Non T2D 3,non-diabetic,Acinar,REG1A,0.0,Non T2D 3,non-diabetic,3
+Non T2D 5,non-diabetic,Acinar,REG1A,0.09920041727308862,Non T2D 5,non-diabetic,5
+Non T2D 6,non-diabetic,Acinar,REG1A,1.4212500911162733,Non T2D 6,non-diabetic,4
+Non T2D 8,non-diabetic,Acinar,REG1A,3.0076613862349,Non T2D 8,non-diabetic,3
+Non T2D 9,non-diabetic,Acinar,REG1A,5.404296877628469,Non T2D 9,non-diabetic,1
+T2D 1,T2D,Acinar,REG1A,2.471196810598798,T2D 1,T2D,4
+T2D 2,T2D,Acinar,REG1A,5.038785189227282,T2D 2,T2D,5
+T2D 3,T2D,Acinar,REG1A,6.194235343291076,T2D 3,T2D,4
+T2D 4,T2D,Acinar,REG1A,1.9801093028508259,T2D 4,T2D,8
+T2D 5,T2D,Acinar,REG1A,0.0,T2D 5,T2D,1
+T2D 6,T2D,Acinar,REG1A,1.4646737150169566,T2D 6,T2D,8
+Non T2D 1,non-diabetic,Immune,PTPRC,0.0,Non T2D 1,non-diabetic,5
+Non T2D 10,non-diabetic,Immune,PTPRC,0.0,Non T2D 10,non-diabetic,2
+Non T2D 11,non-diabetic,Immune,PTPRC,0.0,Non T2D 11,non-diabetic,1
+Non T2D 12,non-diabetic,Immune,PTPRC,0.0,Non T2D 12,non-diabetic,2
+Non T2D 2,non-diabetic,Immune,PTPRC,0.0,Non T2D 2,non-diabetic,2
+Non T2D 3,non-diabetic,Immune,PTPRC,0.0,Non T2D 3,non-diabetic,3
+Non T2D 5,non-diabetic,Immune,PTPRC,0.0,Non T2D 5,non-diabetic,5
+Non T2D 6,non-diabetic,Immune,PTPRC,0.0,Non T2D 6,non-diabetic,4
+Non T2D 8,non-diabetic,Immune,PTPRC,0.0,Non T2D 8,non-diabetic,3
+Non T2D 9,non-diabetic,Immune,PTPRC,0.0,Non T2D 9,non-diabetic,1
+T2D 1,T2D,Immune,PTPRC,0.0,T2D 1,T2D,4
+T2D 2,T2D,Immune,PTPRC,0.0,T2D 2,T2D,5
+T2D 3,T2D,Immune,PTPRC,0.0,T2D 3,T2D,4
+T2D 4,T2D,Immune,PTPRC,0.0,T2D 4,T2D,8
+T2D 5,T2D,Immune,PTPRC,0.0,T2D 5,T2D,1
+T2D 6,T2D,Immune,PTPRC,0.0,T2D 6,T2D,8
+Non T2D 1,non-diabetic,Immune,LST1,0.0,Non T2D 1,non-diabetic,5
+Non T2D 10,non-diabetic,Immune,LST1,0.0,Non T2D 10,non-diabetic,2
+Non T2D 11,non-diabetic,Immune,LST1,0.0,Non T2D 11,non-diabetic,1
+Non T2D 12,non-diabetic,Immune,LST1,0.0,Non T2D 12,non-diabetic,2
+Non T2D 2,non-diabetic,Immune,LST1,0.0,Non T2D 2,non-diabetic,2
+Non T2D 3,non-diabetic,Immune,LST1,0.0,Non T2D 3,non-diabetic,3
+Non T2D 5,non-diabetic,Immune,LST1,0.0,Non T2D 5,non-diabetic,5
+Non T2D 6,non-diabetic,Immune,LST1,0.0,Non T2D 6,non-diabetic,4
+Non T2D 8,non-diabetic,Immune,LST1,0.0,Non T2D 8,non-diabetic,3
+Non T2D 9,non-diabetic,Immune,LST1,0.0,Non T2D 9,non-diabetic,1
+T2D 1,T2D,Immune,LST1,0.0,T2D 1,T2D,4
+T2D 2,T2D,Immune,LST1,0.0,T2D 2,T2D,5
+T2D 3,T2D,Immune,LST1,0.0,T2D 3,T2D,4
+T2D 4,T2D,Immune,LST1,0.0,T2D 4,T2D,8
+T2D 5,T2D,Immune,LST1,0.0,T2D 5,T2D,1
+T2D 6,T2D,Immune,LST1,0.0,T2D 6,T2D,8
+Non T2D 1,non-diabetic,Immune,TYROBP,0.0,Non T2D 1,non-diabetic,5
+Non T2D 10,non-diabetic,Immune,TYROBP,0.0,Non T2D 10,non-diabetic,2
+Non T2D 11,non-diabetic,Immune,TYROBP,0.0,Non T2D 11,non-diabetic,1
+Non T2D 12,non-diabetic,Immune,TYROBP,0.0,Non T2D 12,non-diabetic,2
+Non T2D 2,non-diabetic,Immune,TYROBP,0.0,Non T2D 2,non-diabetic,2
+Non T2D 3,non-diabetic,Immune,TYROBP,0.0,Non T2D 3,non-diabetic,3
+Non T2D 5,non-diabetic,Immune,TYROBP,0.0,Non T2D 5,non-diabetic,5
+Non T2D 6,non-diabetic,Immune,TYROBP,0.0,Non T2D 6,non-diabetic,4
+Non T2D 8,non-diabetic,Immune,TYROBP,0.0,Non T2D 8,non-diabetic,3
+Non T2D 9,non-diabetic,Immune,TYROBP,0.0,Non T2D 9,non-diabetic,1
+T2D 1,T2D,Immune,TYROBP,0.0,T2D 1,T2D,4
+T2D 2,T2D,Immune,TYROBP,0.0,T2D 2,T2D,5
+T2D 3,T2D,Immune,TYROBP,0.0,T2D 3,T2D,4
+T2D 4,T2D,Immune,TYROBP,0.0,T2D 4,T2D,8
+T2D 5,T2D,Immune,TYROBP,0.0,T2D 5,T2D,1
+T2D 6,T2D,Immune,TYROBP,0.0,T2D 6,T2D,8
+Non T2D 1,non-diabetic,Immune,CD68,2.154611689797247,Non T2D 1,non-diabetic,5
+Non T2D 10,non-diabetic,Immune,CD68,2.376678223993844,Non T2D 10,non-diabetic,2
+Non T2D 11,non-diabetic,Immune,CD68,0.0,Non T2D 11,non-diabetic,1
+Non T2D 12,non-diabetic,Immune,CD68,0.0,Non T2D 12,non-diabetic,2
+Non T2D 2,non-diabetic,Immune,CD68,0.0,Non T2D 2,non-diabetic,2
+Non T2D 3,non-diabetic,Immune,CD68,1.7198266130450477,Non T2D 3,non-diabetic,3
+Non T2D 5,non-diabetic,Immune,CD68,0.46543874399256946,Non T2D 5,non-diabetic,5
+Non T2D 6,non-diabetic,Immune,CD68,0.0,Non T2D 6,non-diabetic,4
+Non T2D 8,non-diabetic,Immune,CD68,0.0,Non T2D 8,non-diabetic,3
+Non T2D 9,non-diabetic,Immune,CD68,1.836610908373936,Non T2D 9,non-diabetic,1
+T2D 1,T2D,Immune,CD68,3.182611914075974,T2D 1,T2D,4
+T2D 2,T2D,Immune,CD68,0.9698827717489461,T2D 2,T2D,5
+T2D 3,T2D,Immune,CD68,2.1536703888830973,T2D 3,T2D,4
+T2D 4,T2D,Immune,CD68,1.0018727659675606,T2D 4,T2D,8
+T2D 5,T2D,Immune,CD68,0.0,T2D 5,T2D,1
+T2D 6,T2D,Immune,CD68,0.35507552791926184,T2D 6,T2D,8

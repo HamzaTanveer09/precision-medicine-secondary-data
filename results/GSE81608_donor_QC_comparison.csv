@@ -1,0 +1,9 @@
+condition,cell_subtype,Number_of_Donors,Total_Cells,Mean_Cells_Per_Donor,Mean_Detected_Genes,Median_Detected_Genes,Mean_Total_RPKM
+T2D,PP,6,54,9.0,5683.8,5401.5,560683.43
+T2D,alpha,6,569,94.83,5677.95,5452.25,560069.73
+T2D,beta,6,296,49.33,5641.62,5278.75,490054.81
+T2D,delta,6,30,5.0,5529.14,5562.5,548124.85
+non-diabetic,PP,11,39,3.55,6239.66,5918.5,570240.49
+non-diabetic,alpha,12,377,31.42,6089.47,5872.75,568643.37
+non-diabetic,beta,12,207,17.25,5963.16,5863.75,520023.71
+non-diabetic,delta,10,28,2.8,5894.82,5821.0,607711.52

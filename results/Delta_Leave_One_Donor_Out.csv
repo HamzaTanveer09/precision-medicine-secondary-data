@@ -1,0 +1,81 @@
+Pathway,Removed_Donor,Removed_Donor_Condition,T2D_Control_Difference
+Epithelial Mesenchymal Transition,Non T2D 1,non-diabetic,1.0567524355853846
+Epithelial Mesenchymal Transition,Non T2D 10,non-diabetic,1.0475842834202838
+Epithelial Mesenchymal Transition,Non T2D 11,non-diabetic,1.0490134986725448
+Epithelial Mesenchymal Transition,Non T2D 12,non-diabetic,1.0423920058237264
+Epithelial Mesenchymal Transition,Non T2D 2,non-diabetic,1.0502003758979455
+Epithelial Mesenchymal Transition,Non T2D 3,non-diabetic,1.0541254833077245
+Epithelial Mesenchymal Transition,Non T2D 5,non-diabetic,1.0565354086525087
+Epithelial Mesenchymal Transition,Non T2D 6,non-diabetic,1.0618801546555987
+Epithelial Mesenchymal Transition,Non T2D 8,non-diabetic,1.0580370519777291
+Epithelial Mesenchymal Transition,Non T2D 9,non-diabetic,1.0462699704912346
+Epithelial Mesenchymal Transition,T2D 1,T2D,1.0206237172446766
+Epithelial Mesenchymal Transition,T2D 2,T2D,1.2333712697023969
+Epithelial Mesenchymal Transition,T2D 3,T2D,0.7711423120224208
+Epithelial Mesenchymal Transition,T2D 4,T2D,1.0648005415707393
+Epithelial Mesenchymal Transition,T2D 5,T2D,1.2159174862544526
+Epithelial Mesenchymal Transition,T2D 6,T2D,1.0078190742961222
+Apoptosis,Non T2D 1,non-diabetic,0.9767004979926701
+Apoptosis,Non T2D 10,non-diabetic,0.9239942369532106
+Apoptosis,Non T2D 11,non-diabetic,0.9442010988933973
+Apoptosis,Non T2D 12,non-diabetic,0.9315183601055624
+Apoptosis,Non T2D 2,non-diabetic,0.9421633087181285
+Apoptosis,Non T2D 3,non-diabetic,0.9670501638408342
+Apoptosis,Non T2D 5,non-diabetic,0.9844994885352396
+Apoptosis,Non T2D 6,non-diabetic,0.9572061987298979
+Apoptosis,Non T2D 8,non-diabetic,0.948403675780062
+Apoptosis,Non T2D 9,non-diabetic,0.9584876211334226
+Apoptosis,T2D 1,T2D,0.9638142470853048
+Apoptosis,T2D 2,T2D,1.0374574901024154
+Apoptosis,T2D 3,T2D,0.8615813442232048
+Apoptosis,T2D 4,T2D,0.942390443229919
+Apoptosis,T2D 5,T2D,1.0057291613288786
+Apoptosis,T2D 6,T2D,0.9095621044397322
+TNF-alpha Signaling via NF-kB,Non T2D 1,non-diabetic,0.8551504576313587
+TNF-alpha Signaling via NF-kB,Non T2D 10,non-diabetic,0.834493430063826
+TNF-alpha Signaling via NF-kB,Non T2D 11,non-diabetic,0.8277621021750731
+TNF-alpha Signaling via NF-kB,Non T2D 12,non-diabetic,0.8287284415514646
+TNF-alpha Signaling via NF-kB,Non T2D 2,non-diabetic,0.8192240612937061
+TNF-alpha Signaling via NF-kB,Non T2D 3,non-diabetic,0.8495505119508537
+TNF-alpha Signaling via NF-kB,Non T2D 5,non-diabetic,0.8427144905669542
+TNF-alpha Signaling via NF-kB,Non T2D 6,non-diabetic,0.8520704390147755
+TNF-alpha Signaling via NF-kB,Non T2D 8,non-diabetic,0.8352863334497562
+TNF-alpha Signaling via NF-kB,Non T2D 9,non-diabetic,0.8278470323862752
+TNF-alpha Signaling via NF-kB,T2D 1,T2D,0.8309473768448565
+TNF-alpha Signaling via NF-kB,T2D 2,T2D,0.9165115863605428
+TNF-alpha Signaling via NF-kB,T2D 3,T2D,0.593001066975236
+TNF-alpha Signaling via NF-kB,T2D 4,T2D,0.8964899110716893
+TNF-alpha Signaling via NF-kB,T2D 5,T2D,0.968938071920596
+TNF-alpha Signaling via NF-kB,T2D 6,T2D,0.8178083668775058
+Angiogenesis,Non T2D 1,non-diabetic,1.0796169913460627
+Angiogenesis,Non T2D 10,non-diabetic,1.0542480826974894
+Angiogenesis,Non T2D 11,non-diabetic,1.0406824509639525
+Angiogenesis,Non T2D 12,non-diabetic,1.0657852514695623
+Angiogenesis,Non T2D 2,non-diabetic,1.0661092365047866
+Angiogenesis,Non T2D 3,non-diabetic,1.0914273265970287
+Angiogenesis,Non T2D 5,non-diabetic,1.0789813214451625
+Angiogenesis,Non T2D 6,non-diabetic,1.0631472634443102
+Angiogenesis,Non T2D 8,non-diabetic,1.0905934939415447
+Angiogenesis,Non T2D 9,non-diabetic,1.0859674430363246
+Angiogenesis,T2D 1,T2D,1.0576489962878965
+Angiogenesis,T2D 2,T2D,1.219235393354061
+Angiogenesis,T2D 3,T2D,0.8907446241991624
+Angiogenesis,T2D 4,T2D,1.0823788400600272
+Angiogenesis,T2D 5,T2D,1.1800539165785628
+Angiogenesis,T2D 6,T2D,0.9998735463880253
+Inflammatory Response,Non T2D 1,non-diabetic,0.8548981356059109
+Inflammatory Response,Non T2D 10,non-diabetic,0.8307748969050497
+Inflammatory Response,Non T2D 11,non-diabetic,0.8207426179446762
+Inflammatory Response,Non T2D 12,non-diabetic,0.8296442816453415
+Inflammatory Response,Non T2D 2,non-diabetic,0.8304912007919176
+Inflammatory Response,Non T2D 3,non-diabetic,0.8512001187175313
+Inflammatory Response,Non T2D 5,non-diabetic,0.8420102263574339
+Inflammatory Response,Non T2D 6,non-diabetic,0.8464814269005383
+Inflammatory Response,Non T2D 8,non-diabetic,0.8305385323723279
+Inflammatory Response,Non T2D 9,non-diabetic,0.8287812995857431
+Inflammatory Response,T2D 1,T2D,0.803226853795594
+Inflammatory Response,T2D 2,T2D,0.9638036753766401
+Inflammatory Response,T2D 3,T2D,0.6489562236779796
+Inflammatory Response,T2D 4,T2D,0.8843177011301484
+Inflammatory Response,T2D 5,T2D,0.9596132150813178
+Inflammatory Response,T2D 6,T2D,0.7594199730342027

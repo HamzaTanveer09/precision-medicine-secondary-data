@@ -1,0 +1,1601 @@
+Sample_ID,GEO_Accession,tissue,donor_id,condition,age,ethnicity,gender,cell_subtype
+Sample_1,GSM2157899,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,beta
+Sample_2,GSM2157900,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,beta
+Sample_3,GSM2157901,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,beta
+Sample_4,GSM2157902,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,beta
+Sample_5,GSM2157903,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,beta
+Sample_6,GSM2157904,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,beta
+Sample_7,GSM2157905,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,beta
+Sample_8,GSM2157906,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,beta
+Sample_9,GSM2157907,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,beta
+Sample_10,GSM2157908,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,beta
+Sample_11,GSM2157909,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,beta
+Sample_12,GSM2157910,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,beta
+Sample_13,GSM2157911,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,beta
+Sample_14,GSM2157912,Pancreatic islets,Non T2D 2,non-diabetic,32,C,F,beta
+Sample_15,GSM2157913,Pancreatic islets,Non T2D 2,non-diabetic,32,C,F,beta
+Sample_16,GSM2157914,Pancreatic islets,Non T2D 2,non-diabetic,32,C,F,beta
+Sample_17,GSM2157915,Pancreatic islets,Non T2D 2,non-diabetic,32,C,F,beta
+Sample_18,GSM2157916,Pancreatic islets,Non T2D 2,non-diabetic,32,C,F,beta
+Sample_19,GSM2157917,Pancreatic islets,Non T2D 2,non-diabetic,32,C,F,beta
+Sample_20,GSM2157918,Pancreatic islets,Non T2D 2,non-diabetic,32,C,F,beta
+Sample_21,GSM2157919,Pancreatic islets,Non T2D 2,non-diabetic,32,C,F,beta
+Sample_22,GSM2157920,Pancreatic islets,Non T2D 2,non-diabetic,32,C,F,beta
+Sample_23,GSM2157921,Pancreatic islets,Non T2D 2,non-diabetic,32,C,F,beta
+Sample_24,GSM2157922,Pancreatic islets,Non T2D 2,non-diabetic,32,C,F,beta
+Sample_25,GSM2157923,Pancreatic islets,Non T2D 2,non-diabetic,32,C,F,beta
+Sample_26,GSM2157924,Pancreatic islets,Non T2D 2,non-diabetic,32,C,F,beta
+Sample_27,GSM2157925,Pancreatic islets,Non T2D 3,non-diabetic,23,C,F,beta
+Sample_28,GSM2157926,Pancreatic islets,Non T2D 3,non-diabetic,23,C,F,beta
+Sample_29,GSM2157927,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,beta
+Sample_30,GSM2157928,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,beta
+Sample_31,GSM2157929,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,beta
+Sample_32,GSM2157930,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,beta
+Sample_33,GSM2157931,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,beta
+Sample_34,GSM2157932,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,beta
+Sample_35,GSM2157933,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,beta
+Sample_36,GSM2157934,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,beta
+Sample_37,GSM2157935,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,beta
+Sample_38,GSM2157936,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,beta
+Sample_39,GSM2157937,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,beta
+Sample_40,GSM2157938,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,beta
+Sample_41,GSM2157939,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,beta
+Sample_42,GSM2157940,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,beta
+Sample_43,GSM2157941,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,beta
+Sample_44,GSM2157942,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,beta
+Sample_45,GSM2157943,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,beta
+Sample_46,GSM2157944,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,beta
+Sample_47,GSM2157945,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,beta
+Sample_48,GSM2157946,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,beta
+Sample_49,GSM2157947,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,beta
+Sample_50,GSM2157948,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,beta
+Sample_51,GSM2157949,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,beta
+Sample_52,GSM2157950,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,beta
+Sample_53,GSM2157951,Pancreatic islets,Non T2D 6,non-diabetic,68,C,M,beta
+Sample_54,GSM2157952,Pancreatic islets,Non T2D 6,non-diabetic,68,C,M,beta
+Sample_55,GSM2157953,Pancreatic islets,Non T2D 6,non-diabetic,68,C,M,beta
+Sample_56,GSM2157954,Pancreatic islets,Non T2D 6,non-diabetic,68,C,M,beta
+Sample_57,GSM2157955,Pancreatic islets,Non T2D 6,non-diabetic,68,C,M,beta
+Sample_58,GSM2157956,Pancreatic islets,Non T2D 6,non-diabetic,68,C,M,beta
+Sample_59,GSM2157957,Pancreatic islets,Non T2D 6,non-diabetic,68,C,M,beta
+Sample_60,GSM2157958,Pancreatic islets,Non T2D 7,non-diabetic,29,C,M,beta
+Sample_61,GSM2157959,Pancreatic islets,Non T2D 7,non-diabetic,29,C,M,beta
+Sample_62,GSM2157960,Pancreatic islets,Non T2D 7,non-diabetic,29,C,M,beta
+Sample_63,GSM2157961,Pancreatic islets,Non T2D 7,non-diabetic,29,C,M,beta
+Sample_64,GSM2157962,Pancreatic islets,Non T2D 7,non-diabetic,29,C,M,beta
+Sample_65,GSM2157963,Pancreatic islets,Non T2D 7,non-diabetic,29,C,M,beta
+Sample_66,GSM2157964,Pancreatic islets,Non T2D 7,non-diabetic,29,C,M,beta
+Sample_67,GSM2157965,Pancreatic islets,Non T2D 7,non-diabetic,29,C,M,beta
+Sample_68,GSM2157966,Pancreatic islets,Non T2D 7,non-diabetic,29,C,M,beta
+Sample_69,GSM2157967,Pancreatic islets,Non T2D 7,non-diabetic,29,C,M,beta
+Sample_70,GSM2157968,Pancreatic islets,Non T2D 7,non-diabetic,29,C,M,beta
+Sample_71,GSM2157969,Pancreatic islets,Non T2D 7,non-diabetic,29,C,M,beta
+Sample_72,GSM2157970,Pancreatic islets,Non T2D 7,non-diabetic,29,C,M,beta
+Sample_73,GSM2157971,Pancreatic islets,Non T2D 7,non-diabetic,29,C,M,beta
+Sample_74,GSM2157972,Pancreatic islets,Non T2D 7,non-diabetic,29,C,M,beta
+Sample_75,GSM2157973,Pancreatic islets,Non T2D 7,non-diabetic,29,C,M,beta
+Sample_76,GSM2157974,Pancreatic islets,Non T2D 7,non-diabetic,29,C,M,beta
+Sample_77,GSM2157975,Pancreatic islets,Non T2D 8,non-diabetic,60,AI,M,beta
+Sample_78,GSM2157976,Pancreatic islets,Non T2D 8,non-diabetic,60,AI,M,beta
+Sample_79,GSM2157977,Pancreatic islets,Non T2D 8,non-diabetic,60,AI,M,beta
+Sample_80,GSM2157978,Pancreatic islets,Non T2D 8,non-diabetic,60,AI,M,beta
+Sample_81,GSM2157979,Pancreatic islets,Non T2D 8,non-diabetic,60,AI,M,beta
+Sample_82,GSM2157980,Pancreatic islets,Non T2D 8,non-diabetic,60,AI,M,beta
+Sample_83,GSM2157981,Pancreatic islets,Non T2D 8,non-diabetic,60,AI,M,beta
+Sample_84,GSM2157982,Pancreatic islets,Non T2D 8,non-diabetic,60,AI,M,beta
+Sample_85,GSM2157983,Pancreatic islets,Non T2D 8,non-diabetic,60,AI,M,beta
+Sample_86,GSM2157984,Pancreatic islets,Non T2D 3,non-diabetic,23,C,F,beta
+Sample_87,GSM2157985,Pancreatic islets,Non T2D 3,non-diabetic,23,C,F,beta
+Sample_88,GSM2157986,Pancreatic islets,Non T2D 3,non-diabetic,23,C,F,beta
+Sample_89,GSM2157987,Pancreatic islets,Non T2D 3,non-diabetic,23,C,F,beta
+Sample_90,GSM2157988,Pancreatic islets,Non T2D 3,non-diabetic,23,C,F,beta
+Sample_91,GSM2157989,Pancreatic islets,Non T2D 3,non-diabetic,23,C,F,beta
+Sample_92,GSM2157990,Pancreatic islets,Non T2D 3,non-diabetic,23,C,F,beta
+Sample_93,GSM2157991,Pancreatic islets,Non T2D 3,non-diabetic,23,C,F,beta
+Sample_94,GSM2157992,Pancreatic islets,Non T2D 8,non-diabetic,60,AI,M,beta
+Sample_95,GSM2157993,Pancreatic islets,Non T2D 8,non-diabetic,60,AI,M,beta
+Sample_96,GSM2157994,Pancreatic islets,Non T2D 8,non-diabetic,60,AI,M,beta
+Sample_97,GSM2157995,Pancreatic islets,Non T2D 8,non-diabetic,60,AI,M,beta
+Sample_98,GSM2157996,Pancreatic islets,Non T2D 8,non-diabetic,60,AI,M,beta
+Sample_99,GSM2157997,Pancreatic islets,Non T2D 8,non-diabetic,60,AI,M,beta
+Sample_100,GSM2157998,Pancreatic islets,Non T2D 8,non-diabetic,60,AI,M,beta
+Sample_101,GSM2157999,Pancreatic islets,Non T2D 8,non-diabetic,60,AI,M,beta
+Sample_102,GSM2158000,Pancreatic islets,Non T2D 9,non-diabetic,24,C,F,beta
+Sample_103,GSM2158001,Pancreatic islets,Non T2D 9,non-diabetic,24,C,F,beta
+Sample_104,GSM2158002,Pancreatic islets,Non T2D 9,non-diabetic,24,C,F,beta
+Sample_105,GSM2158003,Pancreatic islets,Non T2D 9,non-diabetic,24,C,F,beta
+Sample_106,GSM2158004,Pancreatic islets,Non T2D 9,non-diabetic,24,C,F,beta
+Sample_107,GSM2158005,Pancreatic islets,Non T2D 9,non-diabetic,24,C,F,beta
+Sample_108,GSM2158006,Pancreatic islets,Non T2D 9,non-diabetic,24,C,F,beta
+Sample_109,GSM2158007,Pancreatic islets,Non T2D 10,non-diabetic,43,C,M,beta
+Sample_110,GSM2158008,Pancreatic islets,Non T2D 10,non-diabetic,43,C,M,beta
+Sample_111,GSM2158009,Pancreatic islets,Non T2D 10,non-diabetic,43,C,M,beta
+Sample_112,GSM2158010,Pancreatic islets,Non T2D 10,non-diabetic,43,C,M,beta
+Sample_113,GSM2158011,Pancreatic islets,Non T2D 10,non-diabetic,43,C,M,beta
+Sample_114,GSM2158012,Pancreatic islets,Non T2D 10,non-diabetic,43,C,M,beta
+Sample_115,GSM2158013,Pancreatic islets,Non T2D 10,non-diabetic,43,C,M,beta
+Sample_116,GSM2158014,Pancreatic islets,Non T2D 10,non-diabetic,43,C,M,beta
+Sample_117,GSM2158015,Pancreatic islets,Non T2D 10,non-diabetic,43,C,M,beta
+Sample_118,GSM2158016,Pancreatic islets,Non T2D 10,non-diabetic,43,C,M,beta
+Sample_119,GSM2158017,Pancreatic islets,Non T2D 10,non-diabetic,43,C,M,beta
+Sample_120,GSM2158018,Pancreatic islets,Non T2D 10,non-diabetic,43,C,M,beta
+Sample_121,GSM2158019,Pancreatic islets,Non T2D 10,non-diabetic,43,C,M,beta
+Sample_122,GSM2158020,Pancreatic islets,Non T2D 10,non-diabetic,43,C,M,beta
+Sample_123,GSM2158021,Pancreatic islets,Non T2D 10,non-diabetic,43,C,M,beta
+Sample_124,GSM2158022,Pancreatic islets,Non T2D 10,non-diabetic,43,C,M,beta
+Sample_125,GSM2158023,Pancreatic islets,Non T2D 10,non-diabetic,43,C,M,beta
+Sample_126,GSM2158024,Pancreatic islets,Non T2D 10,non-diabetic,43,C,M,beta
+Sample_127,GSM2158025,Pancreatic islets,Non T2D 10,non-diabetic,43,C,M,beta
+Sample_128,GSM2158026,Pancreatic islets,Non T2D 10,non-diabetic,43,C,M,beta
+Sample_129,GSM2158027,Pancreatic islets,Non T2D 10,non-diabetic,43,C,M,beta
+Sample_130,GSM2158028,Pancreatic islets,Non T2D 10,non-diabetic,43,C,M,beta
+Sample_131,GSM2158029,Pancreatic islets,Non T2D 10,non-diabetic,43,C,M,beta
+Sample_132,GSM2158030,Pancreatic islets,Non T2D 10,non-diabetic,43,C,M,beta
+Sample_133,GSM2158031,Pancreatic islets,Non T2D 10,non-diabetic,43,C,M,beta
+Sample_134,GSM2158032,Pancreatic islets,Non T2D 10,non-diabetic,43,C,M,beta
+Sample_135,GSM2158033,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,beta
+Sample_136,GSM2158034,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,beta
+Sample_137,GSM2158035,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,beta
+Sample_138,GSM2158036,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,beta
+Sample_139,GSM2158037,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,beta
+Sample_140,GSM2158038,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,beta
+Sample_141,GSM2158039,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,beta
+Sample_142,GSM2158040,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,beta
+Sample_143,GSM2158041,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,beta
+Sample_144,GSM2158042,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,beta
+Sample_145,GSM2158043,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,beta
+Sample_146,GSM2158044,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,beta
+Sample_147,GSM2158045,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,beta
+Sample_148,GSM2158046,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,beta
+Sample_149,GSM2158047,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,beta
+Sample_150,GSM2158048,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,beta
+Sample_151,GSM2158049,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,beta
+Sample_152,GSM2158050,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,beta
+Sample_153,GSM2158051,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,beta
+Sample_154,GSM2158052,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,beta
+Sample_155,GSM2158053,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,beta
+Sample_156,GSM2158054,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,beta
+Sample_157,GSM2158055,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,beta
+Sample_158,GSM2158056,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,beta
+Sample_159,GSM2158057,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,beta
+Sample_160,GSM2158058,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,beta
+Sample_161,GSM2158059,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,beta
+Sample_162,GSM2158060,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,beta
+Sample_163,GSM2158061,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,beta
+Sample_164,GSM2158062,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,beta
+Sample_165,GSM2158063,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,beta
+Sample_166,GSM2158064,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,beta
+Sample_167,GSM2158065,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,beta
+Sample_168,GSM2158066,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,beta
+Sample_169,GSM2158067,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,beta
+Sample_170,GSM2158068,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,beta
+Sample_171,GSM2158069,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,beta
+Sample_172,GSM2158070,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,beta
+Sample_173,GSM2158071,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,beta
+Sample_174,GSM2158072,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,beta
+Sample_175,GSM2158073,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,beta
+Sample_176,GSM2158074,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,beta
+Sample_177,GSM2158075,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,beta
+Sample_178,GSM2158076,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,beta
+Sample_179,GSM2158077,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,beta
+Sample_180,GSM2158078,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,beta
+Sample_181,GSM2158079,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,beta
+Sample_182,GSM2158080,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,beta
+Sample_183,GSM2158081,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,beta
+Sample_184,GSM2158082,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,beta
+Sample_185,GSM2158083,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,beta
+Sample_186,GSM2158084,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,beta
+Sample_187,GSM2158085,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,beta
+Sample_188,GSM2158086,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,beta
+Sample_189,GSM2158087,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,beta
+Sample_190,GSM2158088,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,beta
+Sample_191,GSM2158089,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,beta
+Sample_192,GSM2158090,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,beta
+Sample_193,GSM2158091,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,beta
+Sample_194,GSM2158092,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,beta
+Sample_195,GSM2158093,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,beta
+Sample_196,GSM2158094,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,beta
+Sample_197,GSM2158095,Pancreatic islets,Non T2D 4,non-diabetic,56,C,F,beta
+Sample_198,GSM2158096,Pancreatic islets,Non T2D 4,non-diabetic,56,C,F,beta
+Sample_199,GSM2158097,Pancreatic islets,Non T2D 4,non-diabetic,56,C,F,beta
+Sample_200,GSM2158098,Pancreatic islets,Non T2D 4,non-diabetic,56,C,F,beta
+Sample_201,GSM2158099,Pancreatic islets,Non T2D 4,non-diabetic,56,C,F,beta
+Sample_202,GSM2158100,Pancreatic islets,Non T2D 4,non-diabetic,56,C,F,beta
+Sample_203,GSM2158101,Pancreatic islets,Non T2D 4,non-diabetic,56,C,F,beta
+Sample_204,GSM2158102,Pancreatic islets,Non T2D 4,non-diabetic,56,C,F,beta
+Sample_205,GSM2158103,Pancreatic islets,Non T2D 4,non-diabetic,56,C,F,beta
+Sample_206,GSM2158104,Pancreatic islets,Non T2D 4,non-diabetic,56,C,F,beta
+Sample_207,GSM2158105,Pancreatic islets,Non T2D 4,non-diabetic,56,C,F,beta
+Sample_208,GSM2158106,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_209,GSM2158107,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_210,GSM2158108,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_211,GSM2158109,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_212,GSM2158110,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_213,GSM2158111,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_214,GSM2158112,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_215,GSM2158113,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_216,GSM2158114,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_217,GSM2158115,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_218,GSM2158116,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_219,GSM2158117,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_220,GSM2158118,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_221,GSM2158119,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_222,GSM2158120,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_223,GSM2158121,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_224,GSM2158122,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_225,GSM2158123,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_226,GSM2158124,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_227,GSM2158125,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_228,GSM2158126,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_229,GSM2158127,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_230,GSM2158128,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_231,GSM2158129,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_232,GSM2158130,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_233,GSM2158131,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_234,GSM2158132,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_235,GSM2158133,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_236,GSM2158134,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_237,GSM2158135,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_238,GSM2158136,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_239,GSM2158137,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_240,GSM2158138,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_241,GSM2158139,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_242,GSM2158140,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_243,GSM2158141,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_244,GSM2158142,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_245,GSM2158143,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_246,GSM2158144,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_247,GSM2158145,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_248,GSM2158146,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_249,GSM2158147,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_250,GSM2158148,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_251,GSM2158149,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_252,GSM2158150,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_253,GSM2158151,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_254,GSM2158152,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_255,GSM2158153,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_256,GSM2158154,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_257,GSM2158155,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_258,GSM2158156,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_259,GSM2158157,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_260,GSM2158158,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_261,GSM2158159,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_262,GSM2158160,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_263,GSM2158161,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,alpha
+Sample_264,GSM2158162,Pancreatic islets,Non T2D 2,non-diabetic,32,C,F,alpha
+Sample_265,GSM2158163,Pancreatic islets,Non T2D 2,non-diabetic,32,C,F,alpha
+Sample_266,GSM2158164,Pancreatic islets,Non T2D 2,non-diabetic,32,C,F,alpha
+Sample_267,GSM2158165,Pancreatic islets,Non T2D 2,non-diabetic,32,C,F,alpha
+Sample_268,GSM2158166,Pancreatic islets,Non T2D 3,non-diabetic,23,C,F,alpha
+Sample_269,GSM2158167,Pancreatic islets,Non T2D 3,non-diabetic,23,C,F,alpha
+Sample_270,GSM2158168,Pancreatic islets,Non T2D 3,non-diabetic,23,C,F,alpha
+Sample_271,GSM2158169,Pancreatic islets,Non T2D 3,non-diabetic,23,C,F,alpha
+Sample_272,GSM2158170,Pancreatic islets,Non T2D 3,non-diabetic,23,C,F,alpha
+Sample_273,GSM2158171,Pancreatic islets,Non T2D 3,non-diabetic,23,C,F,alpha
+Sample_274,GSM2158172,Pancreatic islets,Non T2D 3,non-diabetic,23,C,F,alpha
+Sample_275,GSM2158173,Pancreatic islets,Non T2D 3,non-diabetic,23,C,F,alpha
+Sample_276,GSM2158174,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,alpha
+Sample_277,GSM2158175,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,alpha
+Sample_278,GSM2158176,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,alpha
+Sample_279,GSM2158177,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,alpha
+Sample_280,GSM2158178,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,alpha
+Sample_281,GSM2158179,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,alpha
+Sample_282,GSM2158180,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,alpha
+Sample_283,GSM2158181,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,alpha
+Sample_284,GSM2158182,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,alpha
+Sample_285,GSM2158183,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,alpha
+Sample_286,GSM2158184,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,alpha
+Sample_287,GSM2158185,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,alpha
+Sample_288,GSM2158186,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,alpha
+Sample_289,GSM2158187,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,alpha
+Sample_290,GSM2158188,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,alpha
+Sample_291,GSM2158189,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,alpha
+Sample_292,GSM2158190,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,alpha
+Sample_293,GSM2158191,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,alpha
+Sample_294,GSM2158192,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,alpha
+Sample_295,GSM2158193,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,alpha
+Sample_296,GSM2158194,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,alpha
+Sample_297,GSM2158195,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,alpha
+Sample_298,GSM2158196,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,alpha
+Sample_299,GSM2158197,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,alpha
+Sample_300,GSM2158198,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,alpha
+Sample_301,GSM2158199,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,alpha
+Sample_302,GSM2158200,Pancreatic islets,Non T2D 6,non-diabetic,68,C,M,alpha
+Sample_303,GSM2158201,Pancreatic islets,Non T2D 6,non-diabetic,68,C,M,alpha
+Sample_304,GSM2158202,Pancreatic islets,Non T2D 6,non-diabetic,68,C,M,alpha
+Sample_305,GSM2158203,Pancreatic islets,Non T2D 6,non-diabetic,68,C,M,alpha
+Sample_306,GSM2158204,Pancreatic islets,Non T2D 6,non-diabetic,68,C,M,alpha
+Sample_307,GSM2158205,Pancreatic islets,Non T2D 6,non-diabetic,68,C,M,alpha
+Sample_308,GSM2158206,Pancreatic islets,Non T2D 6,non-diabetic,68,C,M,alpha
+Sample_309,GSM2158207,Pancreatic islets,Non T2D 6,non-diabetic,68,C,M,alpha
+Sample_310,GSM2158208,Pancreatic islets,Non T2D 6,non-diabetic,68,C,M,alpha
+Sample_311,GSM2158209,Pancreatic islets,Non T2D 6,non-diabetic,68,C,M,alpha
+Sample_312,GSM2158210,Pancreatic islets,Non T2D 6,non-diabetic,68,C,M,alpha
+Sample_313,GSM2158211,Pancreatic islets,Non T2D 6,non-diabetic,68,C,M,alpha
+Sample_314,GSM2158212,Pancreatic islets,Non T2D 6,non-diabetic,68,C,M,alpha
+Sample_315,GSM2158213,Pancreatic islets,Non T2D 6,non-diabetic,68,C,M,alpha
+Sample_316,GSM2158214,Pancreatic islets,Non T2D 6,non-diabetic,68,C,M,alpha
+Sample_317,GSM2158215,Pancreatic islets,Non T2D 6,non-diabetic,68,C,M,alpha
+Sample_318,GSM2158216,Pancreatic islets,Non T2D 6,non-diabetic,68,C,M,alpha
+Sample_319,GSM2158217,Pancreatic islets,Non T2D 6,non-diabetic,68,C,M,alpha
+Sample_320,GSM2158218,Pancreatic islets,Non T2D 6,non-diabetic,68,C,M,alpha
+Sample_321,GSM2158219,Pancreatic islets,Non T2D 6,non-diabetic,68,C,M,alpha
+Sample_322,GSM2158220,Pancreatic islets,Non T2D 6,non-diabetic,68,C,M,alpha
+Sample_323,GSM2158221,Pancreatic islets,Non T2D 6,non-diabetic,68,C,M,alpha
+Sample_324,GSM2158222,Pancreatic islets,Non T2D 6,non-diabetic,68,C,M,alpha
+Sample_325,GSM2158223,Pancreatic islets,Non T2D 6,non-diabetic,68,C,M,alpha
+Sample_326,GSM2158224,Pancreatic islets,Non T2D 6,non-diabetic,68,C,M,alpha
+Sample_327,GSM2158225,Pancreatic islets,Non T2D 6,non-diabetic,68,C,M,alpha
+Sample_328,GSM2158226,Pancreatic islets,Non T2D 6,non-diabetic,68,C,M,alpha
+Sample_329,GSM2158227,Pancreatic islets,Non T2D 6,non-diabetic,68,C,M,alpha
+Sample_330,GSM2158228,Pancreatic islets,Non T2D 6,non-diabetic,68,C,M,alpha
+Sample_331,GSM2158229,Pancreatic islets,Non T2D 6,non-diabetic,68,C,M,alpha
+Sample_332,GSM2158230,Pancreatic islets,Non T2D 6,non-diabetic,68,C,M,alpha
+Sample_333,GSM2158231,Pancreatic islets,Non T2D 6,non-diabetic,68,C,M,alpha
+Sample_334,GSM2158232,Pancreatic islets,Non T2D 6,non-diabetic,68,C,M,alpha
+Sample_335,GSM2158233,Pancreatic islets,Non T2D 6,non-diabetic,68,C,M,alpha
+Sample_336,GSM2158234,Pancreatic islets,Non T2D 6,non-diabetic,68,C,M,alpha
+Sample_337,GSM2158235,Pancreatic islets,Non T2D 6,non-diabetic,68,C,M,alpha
+Sample_338,GSM2158236,Pancreatic islets,Non T2D 6,non-diabetic,68,C,M,alpha
+Sample_339,GSM2158237,Pancreatic islets,Non T2D 6,non-diabetic,68,C,M,alpha
+Sample_340,GSM2158238,Pancreatic islets,Non T2D 7,non-diabetic,29,C,M,alpha
+Sample_341,GSM2158239,Pancreatic islets,Non T2D 7,non-diabetic,29,C,M,alpha
+Sample_342,GSM2158240,Pancreatic islets,Non T2D 7,non-diabetic,29,C,M,alpha
+Sample_343,GSM2158241,Pancreatic islets,Non T2D 7,non-diabetic,29,C,M,alpha
+Sample_344,GSM2158242,Pancreatic islets,Non T2D 7,non-diabetic,29,C,M,alpha
+Sample_345,GSM2158243,Pancreatic islets,Non T2D 7,non-diabetic,29,C,M,alpha
+Sample_346,GSM2158244,Pancreatic islets,Non T2D 7,non-diabetic,29,C,M,alpha
+Sample_347,GSM2158245,Pancreatic islets,Non T2D 7,non-diabetic,29,C,M,alpha
+Sample_348,GSM2158246,Pancreatic islets,Non T2D 8,non-diabetic,60,AI,M,alpha
+Sample_349,GSM2158247,Pancreatic islets,Non T2D 8,non-diabetic,60,AI,M,alpha
+Sample_350,GSM2158248,Pancreatic islets,Non T2D 8,non-diabetic,60,AI,M,alpha
+Sample_351,GSM2158249,Pancreatic islets,Non T2D 8,non-diabetic,60,AI,M,alpha
+Sample_352,GSM2158250,Pancreatic islets,Non T2D 8,non-diabetic,60,AI,M,alpha
+Sample_353,GSM2158251,Pancreatic islets,Non T2D 8,non-diabetic,60,AI,M,alpha
+Sample_354,GSM2158252,Pancreatic islets,Non T2D 3,non-diabetic,23,C,F,alpha
+Sample_355,GSM2158253,Pancreatic islets,Non T2D 3,non-diabetic,23,C,F,alpha
+Sample_356,GSM2158254,Pancreatic islets,Non T2D 3,non-diabetic,23,C,F,alpha
+Sample_357,GSM2158255,Pancreatic islets,Non T2D 3,non-diabetic,23,C,F,alpha
+Sample_358,GSM2158256,Pancreatic islets,Non T2D 3,non-diabetic,23,C,F,alpha
+Sample_359,GSM2158257,Pancreatic islets,Non T2D 3,non-diabetic,23,C,F,alpha
+Sample_360,GSM2158258,Pancreatic islets,Non T2D 3,non-diabetic,23,C,F,alpha
+Sample_361,GSM2158259,Pancreatic islets,Non T2D 3,non-diabetic,23,C,F,alpha
+Sample_362,GSM2158260,Pancreatic islets,Non T2D 3,non-diabetic,23,C,F,alpha
+Sample_363,GSM2158261,Pancreatic islets,Non T2D 3,non-diabetic,23,C,F,alpha
+Sample_364,GSM2158262,Pancreatic islets,Non T2D 3,non-diabetic,23,C,F,alpha
+Sample_365,GSM2158263,Pancreatic islets,Non T2D 3,non-diabetic,23,C,F,alpha
+Sample_366,GSM2158264,Pancreatic islets,Non T2D 3,non-diabetic,23,C,F,alpha
+Sample_367,GSM2158265,Pancreatic islets,Non T2D 3,non-diabetic,23,C,F,alpha
+Sample_368,GSM2158266,Pancreatic islets,Non T2D 3,non-diabetic,23,C,F,alpha
+Sample_369,GSM2158267,Pancreatic islets,Non T2D 3,non-diabetic,23,C,F,alpha
+Sample_370,GSM2158268,Pancreatic islets,Non T2D 3,non-diabetic,23,C,F,alpha
+Sample_371,GSM2158269,Pancreatic islets,Non T2D 3,non-diabetic,23,C,F,alpha
+Sample_372,GSM2158270,Pancreatic islets,Non T2D 3,non-diabetic,23,C,F,alpha
+Sample_373,GSM2158271,Pancreatic islets,Non T2D 3,non-diabetic,23,C,F,alpha
+Sample_374,GSM2158272,Pancreatic islets,Non T2D 3,non-diabetic,23,C,F,alpha
+Sample_375,GSM2158273,Pancreatic islets,Non T2D 8,non-diabetic,60,AI,M,alpha
+Sample_376,GSM2158274,Pancreatic islets,Non T2D 8,non-diabetic,60,AI,M,alpha
+Sample_377,GSM2158275,Pancreatic islets,Non T2D 8,non-diabetic,60,AI,M,alpha
+Sample_378,GSM2158276,Pancreatic islets,Non T2D 8,non-diabetic,60,AI,M,alpha
+Sample_379,GSM2158277,Pancreatic islets,Non T2D 8,non-diabetic,60,AI,M,alpha
+Sample_380,GSM2158278,Pancreatic islets,Non T2D 8,non-diabetic,60,AI,M,alpha
+Sample_381,GSM2158279,Pancreatic islets,Non T2D 8,non-diabetic,60,AI,M,alpha
+Sample_382,GSM2158280,Pancreatic islets,Non T2D 8,non-diabetic,60,AI,M,alpha
+Sample_383,GSM2158281,Pancreatic islets,Non T2D 9,non-diabetic,24,C,F,alpha
+Sample_384,GSM2158282,Pancreatic islets,Non T2D 9,non-diabetic,24,C,F,alpha
+Sample_385,GSM2158283,Pancreatic islets,Non T2D 9,non-diabetic,24,C,F,alpha
+Sample_386,GSM2158284,Pancreatic islets,Non T2D 9,non-diabetic,24,C,F,alpha
+Sample_387,GSM2158285,Pancreatic islets,Non T2D 9,non-diabetic,24,C,F,alpha
+Sample_388,GSM2158286,Pancreatic islets,Non T2D 9,non-diabetic,24,C,F,alpha
+Sample_389,GSM2158287,Pancreatic islets,Non T2D 9,non-diabetic,24,C,F,alpha
+Sample_390,GSM2158288,Pancreatic islets,Non T2D 9,non-diabetic,24,C,F,alpha
+Sample_391,GSM2158289,Pancreatic islets,Non T2D 9,non-diabetic,24,C,F,alpha
+Sample_392,GSM2158290,Pancreatic islets,Non T2D 9,non-diabetic,24,C,F,alpha
+Sample_393,GSM2158291,Pancreatic islets,Non T2D 9,non-diabetic,24,C,F,alpha
+Sample_394,GSM2158292,Pancreatic islets,Non T2D 9,non-diabetic,24,C,F,alpha
+Sample_395,GSM2158293,Pancreatic islets,Non T2D 9,non-diabetic,24,C,F,alpha
+Sample_396,GSM2158294,Pancreatic islets,Non T2D 9,non-diabetic,24,C,F,alpha
+Sample_397,GSM2158295,Pancreatic islets,Non T2D 9,non-diabetic,24,C,F,alpha
+Sample_398,GSM2158296,Pancreatic islets,Non T2D 9,non-diabetic,24,C,F,alpha
+Sample_399,GSM2158297,Pancreatic islets,Non T2D 9,non-diabetic,24,C,F,alpha
+Sample_400,GSM2158298,Pancreatic islets,Non T2D 9,non-diabetic,24,C,F,alpha
+Sample_401,GSM2158299,Pancreatic islets,Non T2D 9,non-diabetic,24,C,F,alpha
+Sample_402,GSM2158300,Pancreatic islets,Non T2D 9,non-diabetic,24,C,F,alpha
+Sample_403,GSM2158301,Pancreatic islets,Non T2D 9,non-diabetic,24,C,F,alpha
+Sample_404,GSM2158302,Pancreatic islets,Non T2D 9,non-diabetic,24,C,F,alpha
+Sample_405,GSM2158303,Pancreatic islets,Non T2D 9,non-diabetic,24,C,F,alpha
+Sample_406,GSM2158304,Pancreatic islets,Non T2D 9,non-diabetic,24,C,F,alpha
+Sample_407,GSM2158305,Pancreatic islets,Non T2D 9,non-diabetic,24,C,F,alpha
+Sample_408,GSM2158306,Pancreatic islets,Non T2D 9,non-diabetic,24,C,F,alpha
+Sample_409,GSM2158307,Pancreatic islets,Non T2D 10,non-diabetic,43,C,M,alpha
+Sample_410,GSM2158308,Pancreatic islets,Non T2D 10,non-diabetic,43,C,M,alpha
+Sample_411,GSM2158309,Pancreatic islets,Non T2D 10,non-diabetic,43,C,M,alpha
+Sample_412,GSM2158310,Pancreatic islets,Non T2D 10,non-diabetic,43,C,M,alpha
+Sample_413,GSM2158311,Pancreatic islets,Non T2D 10,non-diabetic,43,C,M,alpha
+Sample_414,GSM2158312,Pancreatic islets,Non T2D 10,non-diabetic,43,C,M,alpha
+Sample_415,GSM2158313,Pancreatic islets,Non T2D 10,non-diabetic,43,C,M,alpha
+Sample_416,GSM2158314,Pancreatic islets,Non T2D 10,non-diabetic,43,C,M,alpha
+Sample_417,GSM2158315,Pancreatic islets,Non T2D 10,non-diabetic,43,C,M,alpha
+Sample_418,GSM2158316,Pancreatic islets,Non T2D 10,non-diabetic,43,C,M,alpha
+Sample_419,GSM2158317,Pancreatic islets,Non T2D 10,non-diabetic,43,C,M,alpha
+Sample_420,GSM2158318,Pancreatic islets,Non T2D 10,non-diabetic,43,C,M,alpha
+Sample_421,GSM2158319,Pancreatic islets,Non T2D 10,non-diabetic,43,C,M,alpha
+Sample_422,GSM2158320,Pancreatic islets,Non T2D 10,non-diabetic,43,C,M,alpha
+Sample_423,GSM2158321,Pancreatic islets,Non T2D 10,non-diabetic,43,C,M,alpha
+Sample_424,GSM2158322,Pancreatic islets,Non T2D 10,non-diabetic,43,C,M,alpha
+Sample_425,GSM2158323,Pancreatic islets,Non T2D 10,non-diabetic,43,C,M,alpha
+Sample_426,GSM2158324,Pancreatic islets,Non T2D 10,non-diabetic,43,C,M,alpha
+Sample_427,GSM2158325,Pancreatic islets,Non T2D 10,non-diabetic,43,C,M,alpha
+Sample_428,GSM2158326,Pancreatic islets,Non T2D 10,non-diabetic,43,C,M,alpha
+Sample_429,GSM2158327,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,alpha
+Sample_430,GSM2158328,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,alpha
+Sample_431,GSM2158329,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,alpha
+Sample_432,GSM2158330,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,alpha
+Sample_433,GSM2158331,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,alpha
+Sample_434,GSM2158332,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,alpha
+Sample_435,GSM2158333,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,alpha
+Sample_436,GSM2158334,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,alpha
+Sample_437,GSM2158335,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,alpha
+Sample_438,GSM2158336,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,alpha
+Sample_439,GSM2158337,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,alpha
+Sample_440,GSM2158338,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,alpha
+Sample_441,GSM2158339,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,alpha
+Sample_442,GSM2158340,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,alpha
+Sample_443,GSM2158341,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,alpha
+Sample_444,GSM2158342,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,alpha
+Sample_445,GSM2158343,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,alpha
+Sample_446,GSM2158344,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,alpha
+Sample_447,GSM2158345,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,alpha
+Sample_448,GSM2158346,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,alpha
+Sample_449,GSM2158347,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,alpha
+Sample_450,GSM2158348,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,alpha
+Sample_451,GSM2158349,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,alpha
+Sample_452,GSM2158350,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,alpha
+Sample_453,GSM2158351,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,alpha
+Sample_454,GSM2158352,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,alpha
+Sample_455,GSM2158353,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,alpha
+Sample_456,GSM2158354,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,alpha
+Sample_457,GSM2158355,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,alpha
+Sample_458,GSM2158356,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,alpha
+Sample_459,GSM2158357,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,alpha
+Sample_460,GSM2158358,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,alpha
+Sample_461,GSM2158359,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,alpha
+Sample_462,GSM2158360,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,alpha
+Sample_463,GSM2158361,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,alpha
+Sample_464,GSM2158362,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,alpha
+Sample_465,GSM2158363,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,alpha
+Sample_466,GSM2158364,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,alpha
+Sample_467,GSM2158365,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,alpha
+Sample_468,GSM2158366,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,alpha
+Sample_469,GSM2158367,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,alpha
+Sample_470,GSM2158368,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,alpha
+Sample_471,GSM2158369,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,alpha
+Sample_472,GSM2158370,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,alpha
+Sample_473,GSM2158371,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,alpha
+Sample_474,GSM2158372,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,alpha
+Sample_475,GSM2158373,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,alpha
+Sample_476,GSM2158374,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,alpha
+Sample_477,GSM2158375,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,alpha
+Sample_478,GSM2158376,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_479,GSM2158377,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_480,GSM2158378,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_481,GSM2158379,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_482,GSM2158380,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_483,GSM2158381,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_484,GSM2158382,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_485,GSM2158383,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_486,GSM2158384,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_487,GSM2158385,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_488,GSM2158386,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_489,GSM2158387,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_490,GSM2158388,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_491,GSM2158389,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_492,GSM2158390,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_493,GSM2158391,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_494,GSM2158392,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_495,GSM2158393,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_496,GSM2158394,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_497,GSM2158395,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_498,GSM2158396,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_499,GSM2158397,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_500,GSM2158398,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_501,GSM2158399,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_502,GSM2158400,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_503,GSM2158401,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_504,GSM2158402,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_505,GSM2158403,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_506,GSM2158404,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_507,GSM2158405,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_508,GSM2158406,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_509,GSM2158407,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_510,GSM2158408,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_511,GSM2158409,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_512,GSM2158410,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_513,GSM2158411,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_514,GSM2158412,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_515,GSM2158413,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_516,GSM2158414,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_517,GSM2158415,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_518,GSM2158416,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_519,GSM2158417,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_520,GSM2158418,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_521,GSM2158419,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_522,GSM2158420,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_523,GSM2158421,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_524,GSM2158422,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_525,GSM2158423,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_526,GSM2158424,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_527,GSM2158425,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_528,GSM2158426,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_529,GSM2158427,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_530,GSM2158428,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_531,GSM2158429,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_532,GSM2158430,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_533,GSM2158431,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_534,GSM2158432,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_535,GSM2158433,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_536,GSM2158434,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_537,GSM2158435,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_538,GSM2158436,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_539,GSM2158437,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_540,GSM2158438,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_541,GSM2158439,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_542,GSM2158440,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_543,GSM2158441,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_544,GSM2158442,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_545,GSM2158443,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_546,GSM2158444,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_547,GSM2158445,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_548,GSM2158446,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_549,GSM2158447,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_550,GSM2158448,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_551,GSM2158449,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_552,GSM2158450,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_553,GSM2158451,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_554,GSM2158452,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_555,GSM2158453,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_556,GSM2158454,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_557,GSM2158455,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_558,GSM2158456,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_559,GSM2158457,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_560,GSM2158458,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_561,GSM2158459,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_562,GSM2158460,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_563,GSM2158461,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_564,GSM2158462,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_565,GSM2158463,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_566,GSM2158464,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_567,GSM2158465,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_568,GSM2158466,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_569,GSM2158467,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,alpha
+Sample_570,GSM2158468,Pancreatic islets,Non T2D 4,non-diabetic,56,C,F,alpha
+Sample_571,GSM2158469,Pancreatic islets,Non T2D 4,non-diabetic,56,C,F,alpha
+Sample_572,GSM2158470,Pancreatic islets,Non T2D 4,non-diabetic,56,C,F,alpha
+Sample_573,GSM2158471,Pancreatic islets,Non T2D 4,non-diabetic,56,C,F,alpha
+Sample_574,GSM2158472,Pancreatic islets,Non T2D 4,non-diabetic,56,C,F,alpha
+Sample_575,GSM2158473,Pancreatic islets,Non T2D 4,non-diabetic,56,C,F,alpha
+Sample_576,GSM2158474,Pancreatic islets,Non T2D 4,non-diabetic,56,C,F,alpha
+Sample_577,GSM2158475,Pancreatic islets,Non T2D 4,non-diabetic,56,C,F,alpha
+Sample_578,GSM2158476,Pancreatic islets,Non T2D 4,non-diabetic,56,C,F,alpha
+Sample_579,GSM2158477,Pancreatic islets,Non T2D 4,non-diabetic,56,C,F,alpha
+Sample_580,GSM2158478,Pancreatic islets,Non T2D 4,non-diabetic,56,C,F,alpha
+Sample_581,GSM2158479,Pancreatic islets,Non T2D 4,non-diabetic,56,C,F,alpha
+Sample_582,GSM2158480,Pancreatic islets,Non T2D 4,non-diabetic,56,C,F,alpha
+Sample_583,GSM2158481,Pancreatic islets,Non T2D 4,non-diabetic,56,C,F,alpha
+Sample_584,GSM2158482,Pancreatic islets,Non T2D 4,non-diabetic,56,C,F,alpha
+Sample_585,GSM2158483,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,delta
+Sample_586,GSM2158484,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,delta
+Sample_587,GSM2158485,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,delta
+Sample_588,GSM2158486,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,delta
+Sample_589,GSM2158487,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,delta
+Sample_590,GSM2158488,Pancreatic islets,Non T2D 2,non-diabetic,32,C,F,delta
+Sample_591,GSM2158489,Pancreatic islets,Non T2D 2,non-diabetic,32,C,F,delta
+Sample_592,GSM2158490,Pancreatic islets,Non T2D 3,non-diabetic,23,C,F,delta
+Sample_593,GSM2158491,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,delta
+Sample_594,GSM2158492,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,delta
+Sample_595,GSM2158493,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,delta
+Sample_596,GSM2158494,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,delta
+Sample_597,GSM2158495,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,delta
+Sample_598,GSM2158496,Pancreatic islets,Non T2D 6,non-diabetic,68,C,M,delta
+Sample_599,GSM2158497,Pancreatic islets,Non T2D 6,non-diabetic,68,C,M,delta
+Sample_600,GSM2158498,Pancreatic islets,Non T2D 6,non-diabetic,68,C,M,delta
+Sample_601,GSM2158499,Pancreatic islets,Non T2D 6,non-diabetic,68,C,M,delta
+Sample_602,GSM2158500,Pancreatic islets,Non T2D 8,non-diabetic,60,AI,M,delta
+Sample_603,GSM2158501,Pancreatic islets,Non T2D 3,non-diabetic,23,C,F,delta
+Sample_604,GSM2158502,Pancreatic islets,Non T2D 3,non-diabetic,23,C,F,delta
+Sample_605,GSM2158503,Pancreatic islets,Non T2D 8,non-diabetic,60,AI,M,delta
+Sample_606,GSM2158504,Pancreatic islets,Non T2D 8,non-diabetic,60,AI,M,delta
+Sample_607,GSM2158505,Pancreatic islets,Non T2D 9,non-diabetic,24,C,F,delta
+Sample_608,GSM2158506,Pancreatic islets,Non T2D 10,non-diabetic,43,C,M,delta
+Sample_609,GSM2158507,Pancreatic islets,Non T2D 10,non-diabetic,43,C,M,delta
+Sample_610,GSM2158508,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,delta
+Sample_611,GSM2158509,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,delta
+Sample_612,GSM2158510,Pancreatic islets,Non T2D 12,non-diabetic,56,AA,M,delta
+Sample_613,GSM2158511,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,PP
+Sample_614,GSM2158512,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,PP
+Sample_615,GSM2158513,Pancreatic islets,Non T2D 1,non-diabetic,23,AA,M,PP
+Sample_616,GSM2158514,Pancreatic islets,Non T2D 2,non-diabetic,32,C,F,PP
+Sample_617,GSM2158515,Pancreatic islets,Non T2D 2,non-diabetic,32,C,F,PP
+Sample_618,GSM2158516,Pancreatic islets,Non T2D 2,non-diabetic,32,C,F,PP
+Sample_619,GSM2158517,Pancreatic islets,Non T2D 2,non-diabetic,32,C,F,PP
+Sample_620,GSM2158518,Pancreatic islets,Non T2D 2,non-diabetic,32,C,F,PP
+Sample_621,GSM2158519,Pancreatic islets,Non T2D 3,non-diabetic,23,C,F,PP
+Sample_622,GSM2158520,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,PP
+Sample_623,GSM2158521,Pancreatic islets,Non T2D 5,non-diabetic,27,AA,M,PP
+Sample_624,GSM2158522,Pancreatic islets,Non T2D 6,non-diabetic,68,C,M,PP
+Sample_625,GSM2158523,Pancreatic islets,Non T2D 7,non-diabetic,29,C,M,PP
+Sample_626,GSM2158524,Pancreatic islets,Non T2D 7,non-diabetic,29,C,M,PP
+Sample_627,GSM2158525,Pancreatic islets,Non T2D 7,non-diabetic,29,C,M,PP
+Sample_628,GSM2158526,Pancreatic islets,Non T2D 7,non-diabetic,29,C,M,PP
+Sample_629,GSM2158527,Pancreatic islets,Non T2D 8,non-diabetic,60,AI,M,PP
+Sample_630,GSM2158528,Pancreatic islets,Non T2D 8,non-diabetic,60,AI,M,PP
+Sample_631,GSM2158529,Pancreatic islets,Non T2D 8,non-diabetic,60,AI,M,PP
+Sample_632,GSM2158530,Pancreatic islets,Non T2D 8,non-diabetic,60,AI,M,PP
+Sample_633,GSM2158531,Pancreatic islets,Non T2D 8,non-diabetic,60,AI,M,PP
+Sample_634,GSM2158532,Pancreatic islets,Non T2D 8,non-diabetic,60,AI,M,PP
+Sample_635,GSM2158533,Pancreatic islets,Non T2D 8,non-diabetic,60,AI,M,PP
+Sample_636,GSM2158534,Pancreatic islets,Non T2D 3,non-diabetic,23,C,F,PP
+Sample_637,GSM2158535,Pancreatic islets,Non T2D 8,non-diabetic,60,AI,M,PP
+Sample_638,GSM2158536,Pancreatic islets,Non T2D 8,non-diabetic,60,AI,M,PP
+Sample_639,GSM2158537,Pancreatic islets,Non T2D 8,non-diabetic,60,AI,M,PP
+Sample_640,GSM2158538,Pancreatic islets,Non T2D 8,non-diabetic,60,AI,M,PP
+Sample_641,GSM2158539,Pancreatic islets,Non T2D 9,non-diabetic,24,C,F,PP
+Sample_642,GSM2158540,Pancreatic islets,Non T2D 9,non-diabetic,24,C,F,PP
+Sample_643,GSM2158541,Pancreatic islets,Non T2D 9,non-diabetic,24,C,F,PP
+Sample_644,GSM2158542,Pancreatic islets,Non T2D 9,non-diabetic,24,C,F,PP
+Sample_645,GSM2158543,Pancreatic islets,Non T2D 10,non-diabetic,43,C,M,PP
+Sample_646,GSM2158544,Pancreatic islets,Non T2D 11,non-diabetic,31,H,F,PP
+Sample_647,GSM2158545,Pancreatic islets,Non T2D 4,non-diabetic,56,C,F,PP
+Sample_648,GSM2158546,Pancreatic islets,Non T2D 4,non-diabetic,56,C,F,PP
+Sample_649,GSM2158547,Pancreatic islets,Non T2D 4,non-diabetic,56,C,F,PP
+Sample_650,GSM2158548,Pancreatic islets,Non T2D 4,non-diabetic,56,C,F,PP
+Sample_651,GSM2158549,Pancreatic islets,Non T2D 4,non-diabetic,56,C,F,PP
+Sample_652,GSM2158550,Pancreatic islets,T2D 2,T2D,37,C,F,beta
+Sample_653,GSM2158551,Pancreatic islets,T2D 2,T2D,37,C,F,beta
+Sample_654,GSM2158552,Pancreatic islets,T2D 2,T2D,37,C,F,beta
+Sample_655,GSM2158553,Pancreatic islets,T2D 2,T2D,37,C,F,beta
+Sample_656,GSM2158554,Pancreatic islets,T2D 2,T2D,37,C,F,beta
+Sample_657,GSM2158555,Pancreatic islets,T2D 2,T2D,37,C,F,beta
+Sample_658,GSM2158556,Pancreatic islets,T2D 2,T2D,37,C,F,beta
+Sample_659,GSM2158557,Pancreatic islets,T2D 2,T2D,37,C,F,beta
+Sample_660,GSM2158558,Pancreatic islets,T2D 2,T2D,37,C,F,beta
+Sample_661,GSM2158559,Pancreatic islets,T2D 2,T2D,37,C,F,beta
+Sample_662,GSM2158560,Pancreatic islets,T2D 3,T2D,55,C,F,beta
+Sample_663,GSM2158561,Pancreatic islets,T2D 3,T2D,55,C,F,beta
+Sample_664,GSM2158562,Pancreatic islets,T2D 3,T2D,55,C,F,beta
+Sample_665,GSM2158563,Pancreatic islets,T2D 3,T2D,55,C,F,beta
+Sample_666,GSM2158564,Pancreatic islets,T2D 3,T2D,55,C,F,beta
+Sample_667,GSM2158565,Pancreatic islets,T2D 3,T2D,55,C,F,beta
+Sample_668,GSM2158566,Pancreatic islets,T2D 3,T2D,55,C,F,beta
+Sample_669,GSM2158567,Pancreatic islets,T2D 3,T2D,55,C,F,beta
+Sample_670,GSM2158568,Pancreatic islets,T2D 3,T2D,55,C,F,beta
+Sample_671,GSM2158569,Pancreatic islets,T2D 3,T2D,55,C,F,beta
+Sample_672,GSM2158570,Pancreatic islets,T2D 3,T2D,55,C,F,beta
+Sample_673,GSM2158571,Pancreatic islets,T2D 3,T2D,55,C,F,beta
+Sample_674,GSM2158572,Pancreatic islets,T2D 3,T2D,55,C,F,beta
+Sample_675,GSM2158573,Pancreatic islets,T2D 3,T2D,55,C,F,beta
+Sample_676,GSM2158574,Pancreatic islets,T2D 1,T2D,57,AA,M,beta
+Sample_677,GSM2158575,Pancreatic islets,T2D 1,T2D,57,AA,M,beta
+Sample_678,GSM2158576,Pancreatic islets,T2D 1,T2D,57,AA,M,beta
+Sample_679,GSM2158577,Pancreatic islets,T2D 1,T2D,57,AA,M,beta
+Sample_680,GSM2158578,Pancreatic islets,T2D 3,T2D,55,C,F,beta
+Sample_681,GSM2158579,Pancreatic islets,T2D 3,T2D,55,C,F,beta
+Sample_682,GSM2158580,Pancreatic islets,T2D 3,T2D,55,C,F,beta
+Sample_683,GSM2158581,Pancreatic islets,T2D 3,T2D,55,C,F,beta
+Sample_684,GSM2158582,Pancreatic islets,T2D 3,T2D,55,C,F,beta
+Sample_685,GSM2158583,Pancreatic islets,T2D 3,T2D,55,C,F,beta
+Sample_686,GSM2158584,Pancreatic islets,T2D 3,T2D,55,C,F,beta
+Sample_687,GSM2158585,Pancreatic islets,T2D 3,T2D,55,C,F,beta
+Sample_688,GSM2158586,Pancreatic islets,T2D 3,T2D,55,C,F,beta
+Sample_689,GSM2158587,Pancreatic islets,T2D 3,T2D,55,C,F,beta
+Sample_690,GSM2158588,Pancreatic islets,T2D 3,T2D,55,C,F,beta
+Sample_691,GSM2158589,Pancreatic islets,T2D 3,T2D,55,C,F,beta
+Sample_692,GSM2158590,Pancreatic islets,T2D 3,T2D,55,C,F,beta
+Sample_693,GSM2158591,Pancreatic islets,T2D 3,T2D,55,C,F,beta
+Sample_694,GSM2158592,Pancreatic islets,T2D 3,T2D,55,C,F,beta
+Sample_695,GSM2158593,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_696,GSM2158594,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_697,GSM2158595,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_698,GSM2158596,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_699,GSM2158597,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_700,GSM2158598,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_701,GSM2158599,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_702,GSM2158600,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_703,GSM2158601,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_704,GSM2158602,Pancreatic islets,T2D 1,T2D,57,AA,M,beta
+Sample_705,GSM2158603,Pancreatic islets,T2D 1,T2D,57,AA,M,beta
+Sample_706,GSM2158604,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_707,GSM2158605,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_708,GSM2158606,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_709,GSM2158607,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_710,GSM2158608,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_711,GSM2158609,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_712,GSM2158610,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_713,GSM2158611,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_714,GSM2158612,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_715,GSM2158613,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_716,GSM2158614,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_717,GSM2158615,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_718,GSM2158616,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_719,GSM2158617,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_720,GSM2158618,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_721,GSM2158619,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_722,GSM2158620,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_723,GSM2158621,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_724,GSM2158622,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_725,GSM2158623,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_726,GSM2158624,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_727,GSM2158625,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_728,GSM2158626,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_729,GSM2158627,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_730,GSM2158628,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_731,GSM2158629,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_732,GSM2158630,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_733,GSM2158631,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_734,GSM2158632,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_735,GSM2158633,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_736,GSM2158634,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_737,GSM2158635,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_738,GSM2158636,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_739,GSM2158637,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_740,GSM2158638,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_741,GSM2158639,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_742,GSM2158640,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_743,GSM2158641,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_744,GSM2158642,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_745,GSM2158643,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_746,GSM2158644,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_747,GSM2158645,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_748,GSM2158646,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_749,GSM2158647,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_750,GSM2158648,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_751,GSM2158649,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_752,GSM2158650,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_753,GSM2158651,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_754,GSM2158652,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_755,GSM2158653,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_756,GSM2158654,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_757,GSM2158655,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_758,GSM2158656,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_759,GSM2158657,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_760,GSM2158658,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_761,GSM2158659,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_762,GSM2158660,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_763,GSM2158661,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_764,GSM2158662,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_765,GSM2158663,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_766,GSM2158664,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_767,GSM2158665,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_768,GSM2158666,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_769,GSM2158667,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_770,GSM2158668,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_771,GSM2158669,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_772,GSM2158670,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_773,GSM2158671,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_774,GSM2158672,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_775,GSM2158673,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_776,GSM2158674,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_777,GSM2158675,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_778,GSM2158676,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_779,GSM2158677,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_780,GSM2158678,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_781,GSM2158679,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_782,GSM2158680,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_783,GSM2158681,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_784,GSM2158682,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_785,GSM2158683,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_786,GSM2158684,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_787,GSM2158685,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_788,GSM2158686,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_789,GSM2158687,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_790,GSM2158688,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_791,GSM2158689,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_792,GSM2158690,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_793,GSM2158691,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_794,GSM2158692,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_795,GSM2158693,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_796,GSM2158694,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_797,GSM2158695,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_798,GSM2158696,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_799,GSM2158697,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_800,GSM2158698,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_801,GSM2158699,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_802,GSM2158700,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_803,GSM2158701,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_804,GSM2158702,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_805,GSM2158703,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_806,GSM2158704,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_807,GSM2158705,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_808,GSM2158706,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_809,GSM2158707,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_810,GSM2158708,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_811,GSM2158709,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_812,GSM2158710,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_813,GSM2158711,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_814,GSM2158712,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_815,GSM2158713,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_816,GSM2158714,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_817,GSM2158715,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_818,GSM2158716,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_819,GSM2158717,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_820,GSM2158718,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_821,GSM2158719,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_822,GSM2158720,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_823,GSM2158721,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_824,GSM2158722,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_825,GSM2158723,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_826,GSM2158724,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_827,GSM2158725,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_828,GSM2158726,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_829,GSM2158727,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_830,GSM2158728,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_831,GSM2158729,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_832,GSM2158730,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_833,GSM2158731,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_834,GSM2158732,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_835,GSM2158733,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_836,GSM2158734,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_837,GSM2158735,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_838,GSM2158736,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_839,GSM2158737,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_840,GSM2158738,Pancreatic islets,T2D 4,T2D,41,H,F,beta
+Sample_841,GSM2158739,Pancreatic islets,T2D 1,T2D,57,AA,M,beta
+Sample_842,GSM2158740,Pancreatic islets,T2D 1,T2D,57,AA,M,beta
+Sample_843,GSM2158741,Pancreatic islets,T2D 1,T2D,57,AA,M,beta
+Sample_844,GSM2158742,Pancreatic islets,T2D 1,T2D,57,AA,M,beta
+Sample_845,GSM2158743,Pancreatic islets,T2D 1,T2D,57,AA,M,beta
+Sample_846,GSM2158744,Pancreatic islets,T2D 1,T2D,57,AA,M,beta
+Sample_847,GSM2158745,Pancreatic islets,T2D 2,T2D,37,C,F,beta
+Sample_848,GSM2158746,Pancreatic islets,T2D 2,T2D,37,C,F,beta
+Sample_849,GSM2158747,Pancreatic islets,T2D 2,T2D,37,C,F,beta
+Sample_850,GSM2158748,Pancreatic islets,T2D 2,T2D,37,C,F,beta
+Sample_851,GSM2158749,Pancreatic islets,T2D 2,T2D,37,C,F,beta
+Sample_852,GSM2158750,Pancreatic islets,T2D 2,T2D,37,C,F,beta
+Sample_853,GSM2158751,Pancreatic islets,T2D 2,T2D,37,C,F,beta
+Sample_854,GSM2158752,Pancreatic islets,T2D 2,T2D,37,C,F,beta
+Sample_855,GSM2158753,Pancreatic islets,T2D 5,T2D,42,C,M,beta
+Sample_856,GSM2158754,Pancreatic islets,T2D 5,T2D,42,C,M,beta
+Sample_857,GSM2158755,Pancreatic islets,T2D 5,T2D,42,C,M,beta
+Sample_858,GSM2158756,Pancreatic islets,T2D 5,T2D,42,C,M,beta
+Sample_859,GSM2158757,Pancreatic islets,T2D 5,T2D,42,C,M,beta
+Sample_860,GSM2158758,Pancreatic islets,T2D 5,T2D,42,C,M,beta
+Sample_861,GSM2158759,Pancreatic islets,T2D 5,T2D,42,C,M,beta
+Sample_862,GSM2158760,Pancreatic islets,T2D 5,T2D,42,C,M,beta
+Sample_863,GSM2158761,Pancreatic islets,T2D 5,T2D,42,C,M,beta
+Sample_864,GSM2158762,Pancreatic islets,T2D 5,T2D,42,C,M,beta
+Sample_865,GSM2158763,Pancreatic islets,T2D 5,T2D,42,C,M,beta
+Sample_866,GSM2158764,Pancreatic islets,T2D 5,T2D,42,C,M,beta
+Sample_867,GSM2158765,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_868,GSM2158766,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_869,GSM2158767,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_870,GSM2158768,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_871,GSM2158769,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_872,GSM2158770,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_873,GSM2158771,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_874,GSM2158772,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_875,GSM2158773,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_876,GSM2158774,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_877,GSM2158775,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_878,GSM2158776,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_879,GSM2158777,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_880,GSM2158778,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_881,GSM2158779,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_882,GSM2158780,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_883,GSM2158781,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_884,GSM2158782,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_885,GSM2158783,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_886,GSM2158784,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_887,GSM2158785,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_888,GSM2158786,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_889,GSM2158787,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_890,GSM2158788,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_891,GSM2158789,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_892,GSM2158790,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_893,GSM2158791,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_894,GSM2158792,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_895,GSM2158793,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_896,GSM2158794,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_897,GSM2158795,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_898,GSM2158796,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_899,GSM2158797,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_900,GSM2158798,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_901,GSM2158799,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_902,GSM2158800,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_903,GSM2158801,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_904,GSM2158802,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_905,GSM2158803,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_906,GSM2158804,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_907,GSM2158805,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_908,GSM2158806,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_909,GSM2158807,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_910,GSM2158808,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_911,GSM2158809,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_912,GSM2158810,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_913,GSM2158811,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_914,GSM2158812,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_915,GSM2158813,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_916,GSM2158814,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_917,GSM2158815,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_918,GSM2158816,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_919,GSM2158817,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_920,GSM2158818,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_921,GSM2158819,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_922,GSM2158820,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_923,GSM2158821,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_924,GSM2158822,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_925,GSM2158823,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_926,GSM2158824,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_927,GSM2158825,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_928,GSM2158826,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_929,GSM2158827,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_930,GSM2158828,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_931,GSM2158829,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_932,GSM2158830,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_933,GSM2158831,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_934,GSM2158832,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_935,GSM2158833,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_936,GSM2158834,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_937,GSM2158835,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_938,GSM2158836,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_939,GSM2158837,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_940,GSM2158838,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_941,GSM2158839,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_942,GSM2158840,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_943,GSM2158842,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_944,GSM2158843,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_945,GSM2158844,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_946,GSM2158846,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_947,GSM2158848,Pancreatic islets,T2D 6,T2D,51,H,M,beta
+Sample_948,GSM2158849,Pancreatic islets,T2D 2,T2D,37,C,F,alpha
+Sample_949,GSM2158850,Pancreatic islets,T2D 2,T2D,37,C,F,alpha
+Sample_950,GSM2158852,Pancreatic islets,T2D 2,T2D,37,C,F,alpha
+Sample_951,GSM2158853,Pancreatic islets,T2D 2,T2D,37,C,F,alpha
+Sample_952,GSM2158855,Pancreatic islets,T2D 2,T2D,37,C,F,alpha
+Sample_953,GSM2158856,Pancreatic islets,T2D 2,T2D,37,C,F,alpha
+Sample_954,GSM2158858,Pancreatic islets,T2D 2,T2D,37,C,F,alpha
+Sample_955,GSM2158859,Pancreatic islets,T2D 2,T2D,37,C,F,alpha
+Sample_956,GSM2158861,Pancreatic islets,T2D 2,T2D,37,C,F,alpha
+Sample_957,GSM2158862,Pancreatic islets,T2D 2,T2D,37,C,F,alpha
+Sample_958,GSM2158863,Pancreatic islets,T2D 2,T2D,37,C,F,alpha
+Sample_959,GSM2158865,Pancreatic islets,T2D 2,T2D,37,C,F,alpha
+Sample_960,GSM2158866,Pancreatic islets,T2D 2,T2D,37,C,F,alpha
+Sample_961,GSM2158868,Pancreatic islets,T2D 2,T2D,37,C,F,alpha
+Sample_962,GSM2158869,Pancreatic islets,T2D 2,T2D,37,C,F,alpha
+Sample_963,GSM2158871,Pancreatic islets,T2D 2,T2D,37,C,F,alpha
+Sample_964,GSM2158872,Pancreatic islets,T2D 2,T2D,37,C,F,alpha
+Sample_965,GSM2158874,Pancreatic islets,T2D 2,T2D,37,C,F,alpha
+Sample_966,GSM2158875,Pancreatic islets,T2D 2,T2D,37,C,F,alpha
+Sample_967,GSM2158877,Pancreatic islets,T2D 2,T2D,37,C,F,alpha
+Sample_968,GSM2158878,Pancreatic islets,T2D 2,T2D,37,C,F,alpha
+Sample_969,GSM2158879,Pancreatic islets,T2D 2,T2D,37,C,F,alpha
+Sample_970,GSM2158881,Pancreatic islets,T2D 2,T2D,37,C,F,alpha
+Sample_971,GSM2158882,Pancreatic islets,T2D 2,T2D,37,C,F,alpha
+Sample_972,GSM2158884,Pancreatic islets,T2D 2,T2D,37,C,F,alpha
+Sample_973,GSM2158885,Pancreatic islets,T2D 2,T2D,37,C,F,alpha
+Sample_974,GSM2158887,Pancreatic islets,T2D 2,T2D,37,C,F,alpha
+Sample_975,GSM2158888,Pancreatic islets,T2D 3,T2D,55,C,F,alpha
+Sample_976,GSM2158889,Pancreatic islets,T2D 3,T2D,55,C,F,alpha
+Sample_977,GSM2158891,Pancreatic islets,T2D 3,T2D,55,C,F,alpha
+Sample_978,GSM2158892,Pancreatic islets,T2D 3,T2D,55,C,F,alpha
+Sample_979,GSM2158894,Pancreatic islets,T2D 3,T2D,55,C,F,alpha
+Sample_980,GSM2158895,Pancreatic islets,T2D 3,T2D,55,C,F,alpha
+Sample_981,GSM2158896,Pancreatic islets,T2D 3,T2D,55,C,F,alpha
+Sample_982,GSM2158898,Pancreatic islets,T2D 3,T2D,55,C,F,alpha
+Sample_983,GSM2158899,Pancreatic islets,T2D 3,T2D,55,C,F,alpha
+Sample_984,GSM2158901,Pancreatic islets,T2D 3,T2D,55,C,F,alpha
+Sample_985,GSM2158902,Pancreatic islets,T2D 3,T2D,55,C,F,alpha
+Sample_986,GSM2158904,Pancreatic islets,T2D 3,T2D,55,C,F,alpha
+Sample_987,GSM2158906,Pancreatic islets,T2D 3,T2D,55,C,F,alpha
+Sample_988,GSM2158907,Pancreatic islets,T2D 3,T2D,55,C,F,alpha
+Sample_989,GSM2158908,Pancreatic islets,T2D 3,T2D,55,C,F,alpha
+Sample_990,GSM2158910,Pancreatic islets,T2D 3,T2D,55,C,F,alpha
+Sample_991,GSM2158911,Pancreatic islets,T2D 3,T2D,55,C,F,alpha
+Sample_992,GSM2158913,Pancreatic islets,T2D 3,T2D,55,C,F,alpha
+Sample_993,GSM2158914,Pancreatic islets,T2D 3,T2D,55,C,F,alpha
+Sample_994,GSM2158916,Pancreatic islets,T2D 3,T2D,55,C,F,alpha
+Sample_995,GSM2158917,Pancreatic islets,T2D 1,T2D,57,AA,M,alpha
+Sample_996,GSM2158919,Pancreatic islets,T2D 1,T2D,57,AA,M,alpha
+Sample_997,GSM2158920,Pancreatic islets,T2D 1,T2D,57,AA,M,alpha
+Sample_998,GSM2158922,Pancreatic islets,T2D 1,T2D,57,AA,M,alpha
+Sample_999,GSM2158923,Pancreatic islets,T2D 1,T2D,57,AA,M,alpha
+Sample_1000,GSM2158925,Pancreatic islets,T2D 1,T2D,57,AA,M,alpha
+Sample_1001,GSM2158926,Pancreatic islets,T2D 1,T2D,57,AA,M,alpha
+Sample_1002,GSM2158928,Pancreatic islets,T2D 1,T2D,57,AA,M,alpha
+Sample_1003,GSM2158929,Pancreatic islets,T2D 1,T2D,57,AA,M,alpha
+Sample_1004,GSM2158931,Pancreatic islets,T2D 1,T2D,57,AA,M,alpha
+Sample_1005,GSM2158932,Pancreatic islets,T2D 1,T2D,57,AA,M,alpha
+Sample_1006,GSM2158934,Pancreatic islets,T2D 1,T2D,57,AA,M,alpha
+Sample_1007,GSM2158935,Pancreatic islets,T2D 1,T2D,57,AA,M,alpha
+Sample_1008,GSM2158936,Pancreatic islets,T2D 1,T2D,57,AA,M,alpha
+Sample_1009,GSM2158937,Pancreatic islets,T2D 1,T2D,57,AA,M,alpha
+Sample_1010,GSM2158938,Pancreatic islets,T2D 1,T2D,57,AA,M,alpha
+Sample_1011,GSM2158939,Pancreatic islets,T2D 1,T2D,57,AA,M,alpha
+Sample_1012,GSM2158940,Pancreatic islets,T2D 1,T2D,57,AA,M,alpha
+Sample_1013,GSM2158941,Pancreatic islets,T2D 1,T2D,57,AA,M,alpha
+Sample_1014,GSM2158942,Pancreatic islets,T2D 3,T2D,55,C,F,alpha
+Sample_1015,GSM2158943,Pancreatic islets,T2D 3,T2D,55,C,F,alpha
+Sample_1016,GSM2158944,Pancreatic islets,T2D 3,T2D,55,C,F,alpha
+Sample_1017,GSM2158945,Pancreatic islets,T2D 3,T2D,55,C,F,alpha
+Sample_1018,GSM2158946,Pancreatic islets,T2D 3,T2D,55,C,F,alpha
+Sample_1019,GSM2158947,Pancreatic islets,T2D 3,T2D,55,C,F,alpha
+Sample_1020,GSM2158948,Pancreatic islets,T2D 3,T2D,55,C,F,alpha
+Sample_1021,GSM2158949,Pancreatic islets,T2D 3,T2D,55,C,F,alpha
+Sample_1022,GSM2158950,Pancreatic islets,T2D 3,T2D,55,C,F,alpha
+Sample_1023,GSM2158951,Pancreatic islets,T2D 3,T2D,55,C,F,alpha
+Sample_1024,GSM2158952,Pancreatic islets,T2D 3,T2D,55,C,F,alpha
+Sample_1025,GSM2158953,Pancreatic islets,T2D 3,T2D,55,C,F,alpha
+Sample_1026,GSM2158954,Pancreatic islets,T2D 3,T2D,55,C,F,alpha
+Sample_1027,GSM2158955,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1028,GSM2158956,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1029,GSM2158957,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1030,GSM2158958,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1031,GSM2158959,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1032,GSM2158960,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1033,GSM2158961,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1034,GSM2158962,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1035,GSM2158963,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1036,GSM2158964,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1037,GSM2158965,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1038,GSM2158966,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1039,GSM2158967,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1040,GSM2158968,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1041,GSM2158969,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1042,GSM2158970,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1043,GSM2158971,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1044,GSM2158972,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1045,GSM2158973,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1046,GSM2158974,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1047,GSM2158975,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1048,GSM2158976,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1049,GSM2158977,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1050,GSM2158978,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1051,GSM2158979,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1052,GSM2158980,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1053,GSM2158981,Pancreatic islets,T2D 1,T2D,57,AA,M,alpha
+Sample_1054,GSM2158982,Pancreatic islets,T2D 1,T2D,57,AA,M,alpha
+Sample_1055,GSM2158983,Pancreatic islets,T2D 1,T2D,57,AA,M,alpha
+Sample_1056,GSM2158984,Pancreatic islets,T2D 1,T2D,57,AA,M,alpha
+Sample_1057,GSM2158985,Pancreatic islets,T2D 1,T2D,57,AA,M,alpha
+Sample_1058,GSM2158986,Pancreatic islets,T2D 1,T2D,57,AA,M,alpha
+Sample_1059,GSM2158987,Pancreatic islets,T2D 1,T2D,57,AA,M,alpha
+Sample_1060,GSM2158988,Pancreatic islets,T2D 1,T2D,57,AA,M,alpha
+Sample_1061,GSM2158989,Pancreatic islets,T2D 1,T2D,57,AA,M,alpha
+Sample_1062,GSM2158990,Pancreatic islets,T2D 1,T2D,57,AA,M,alpha
+Sample_1063,GSM2158991,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1064,GSM2158992,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1065,GSM2158993,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1066,GSM2158994,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1067,GSM2158995,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1068,GSM2158996,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1069,GSM2158997,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1070,GSM2158998,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1071,GSM2158999,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1072,GSM2159000,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1073,GSM2159001,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1074,GSM2159002,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1075,GSM2159003,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1076,GSM2159004,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1077,GSM2159005,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1078,GSM2159006,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1079,GSM2159007,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1080,GSM2159008,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1081,GSM2159009,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1082,GSM2159010,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1083,GSM2159011,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1084,GSM2159012,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1085,GSM2159013,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1086,GSM2159014,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1087,GSM2159015,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1088,GSM2159016,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1089,GSM2159017,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1090,GSM2159018,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1091,GSM2159019,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1092,GSM2159020,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1093,GSM2159021,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1094,GSM2159022,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1095,GSM2159023,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1096,GSM2159024,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1097,GSM2159025,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1098,GSM2159026,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1099,GSM2159027,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1100,GSM2159028,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1101,GSM2159029,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1102,GSM2159030,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1103,GSM2159031,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1104,GSM2159032,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1105,GSM2159033,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1106,GSM2159034,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1107,GSM2159035,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1108,GSM2159036,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1109,GSM2159037,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1110,GSM2159038,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1111,GSM2159039,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1112,GSM2159040,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1113,GSM2159041,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1114,GSM2159042,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1115,GSM2159043,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1116,GSM2159044,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1117,GSM2159045,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1118,GSM2159046,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1119,GSM2159047,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1120,GSM2159048,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1121,GSM2159049,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1122,GSM2159050,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1123,GSM2159051,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1124,GSM2159052,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1125,GSM2159053,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1126,GSM2159054,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1127,GSM2159055,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1128,GSM2159056,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1129,GSM2159057,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1130,GSM2159058,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1131,GSM2159059,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1132,GSM2159060,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1133,GSM2159061,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1134,GSM2159062,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1135,GSM2159063,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1136,GSM2159064,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1137,GSM2159065,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1138,GSM2159066,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1139,GSM2159067,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1140,GSM2159068,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1141,GSM2159069,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1142,GSM2159070,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1143,GSM2159071,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1144,GSM2159072,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1145,GSM2159073,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1146,GSM2159074,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1147,GSM2159075,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1148,GSM2159076,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1149,GSM2159077,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1150,GSM2159078,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1151,GSM2159079,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1152,GSM2159080,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1153,GSM2159081,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1154,GSM2159082,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1155,GSM2159083,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1156,GSM2159084,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1157,GSM2159085,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1158,GSM2159086,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1159,GSM2159087,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1160,GSM2159088,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1161,GSM2159089,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1162,GSM2159090,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1163,GSM2159091,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1164,GSM2159092,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1165,GSM2159093,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1166,GSM2159094,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1167,GSM2159095,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1168,GSM2159096,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1169,GSM2159097,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1170,GSM2159098,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1171,GSM2159099,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1172,GSM2159100,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1173,GSM2159101,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1174,GSM2159102,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1175,GSM2159103,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1176,GSM2159104,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1177,GSM2159105,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1178,GSM2159106,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1179,GSM2159107,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1180,GSM2159108,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1181,GSM2159109,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1182,GSM2159110,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1183,GSM2159111,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1184,GSM2159112,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1185,GSM2159113,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1186,GSM2159114,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1187,GSM2159115,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1188,GSM2159116,Pancreatic islets,T2D 4,T2D,41,H,F,alpha
+Sample_1189,GSM2159117,Pancreatic islets,T2D 1,T2D,57,AA,M,alpha
+Sample_1190,GSM2159118,Pancreatic islets,T2D 1,T2D,57,AA,M,alpha
+Sample_1191,GSM2159119,Pancreatic islets,T2D 1,T2D,57,AA,M,alpha
+Sample_1192,GSM2159120,Pancreatic islets,T2D 1,T2D,57,AA,M,alpha
+Sample_1193,GSM2159121,Pancreatic islets,T2D 1,T2D,57,AA,M,alpha
+Sample_1194,GSM2159122,Pancreatic islets,T2D 1,T2D,57,AA,M,alpha
+Sample_1195,GSM2159123,Pancreatic islets,T2D 1,T2D,57,AA,M,alpha
+Sample_1196,GSM2159124,Pancreatic islets,T2D 1,T2D,57,AA,M,alpha
+Sample_1197,GSM2159125,Pancreatic islets,T2D 1,T2D,57,AA,M,alpha
+Sample_1198,GSM2159126,Pancreatic islets,T2D 1,T2D,57,AA,M,alpha
+Sample_1199,GSM2159127,Pancreatic islets,T2D 2,T2D,37,C,F,alpha
+Sample_1200,GSM2159128,Pancreatic islets,T2D 2,T2D,37,C,F,alpha
+Sample_1201,GSM2159129,Pancreatic islets,T2D 2,T2D,37,C,F,alpha
+Sample_1202,GSM2159130,Pancreatic islets,T2D 2,T2D,37,C,F,alpha
+Sample_1203,GSM2159131,Pancreatic islets,T2D 2,T2D,37,C,F,alpha
+Sample_1204,GSM2159132,Pancreatic islets,T2D 2,T2D,37,C,F,alpha
+Sample_1205,GSM2159133,Pancreatic islets,T2D 2,T2D,37,C,F,alpha
+Sample_1206,GSM2159134,Pancreatic islets,T2D 2,T2D,37,C,F,alpha
+Sample_1207,GSM2159135,Pancreatic islets,T2D 2,T2D,37,C,F,alpha
+Sample_1208,GSM2159136,Pancreatic islets,T2D 2,T2D,37,C,F,alpha
+Sample_1209,GSM2159137,Pancreatic islets,T2D 2,T2D,37,C,F,alpha
+Sample_1210,GSM2159138,Pancreatic islets,T2D 2,T2D,37,C,F,alpha
+Sample_1211,GSM2159139,Pancreatic islets,T2D 2,T2D,37,C,F,alpha
+Sample_1212,GSM2159140,Pancreatic islets,T2D 2,T2D,37,C,F,alpha
+Sample_1213,GSM2159141,Pancreatic islets,T2D 2,T2D,37,C,F,alpha
+Sample_1214,GSM2159142,Pancreatic islets,T2D 2,T2D,37,C,F,alpha
+Sample_1215,GSM2159143,Pancreatic islets,T2D 2,T2D,37,C,F,alpha
+Sample_1216,GSM2159144,Pancreatic islets,T2D 2,T2D,37,C,F,alpha
+Sample_1217,GSM2159145,Pancreatic islets,T2D 2,T2D,37,C,F,alpha
+Sample_1218,GSM2159146,Pancreatic islets,T2D 2,T2D,37,C,F,alpha
+Sample_1219,GSM2159147,Pancreatic islets,T2D 2,T2D,37,C,F,alpha
+Sample_1220,GSM2159148,Pancreatic islets,T2D 2,T2D,37,C,F,alpha
+Sample_1221,GSM2159149,Pancreatic islets,T2D 2,T2D,37,C,F,alpha
+Sample_1222,GSM2159150,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1223,GSM2159151,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1224,GSM2159152,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1225,GSM2159153,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1226,GSM2159154,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1227,GSM2159155,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1228,GSM2159156,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1229,GSM2159157,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1230,GSM2159158,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1231,GSM2159159,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1232,GSM2159160,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1233,GSM2159161,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1234,GSM2159162,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1235,GSM2159163,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1236,GSM2159164,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1237,GSM2159165,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1238,GSM2159166,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1239,GSM2159167,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1240,GSM2159168,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1241,GSM2159169,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1242,GSM2159170,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1243,GSM2159171,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1244,GSM2159172,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1245,GSM2159173,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1246,GSM2159174,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1247,GSM2159175,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1248,GSM2159176,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1249,GSM2159177,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1250,GSM2159178,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1251,GSM2159179,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1252,GSM2159180,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1253,GSM2159181,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1254,GSM2159182,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1255,GSM2159183,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1256,GSM2159184,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1257,GSM2159185,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1258,GSM2159186,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1259,GSM2159187,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1260,GSM2159188,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1261,GSM2159189,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1262,GSM2159190,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1263,GSM2159191,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1264,GSM2159192,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1265,GSM2159193,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1266,GSM2159194,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1267,GSM2159195,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1268,GSM2159196,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1269,GSM2159197,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1270,GSM2159198,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1271,GSM2159199,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1272,GSM2159200,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1273,GSM2159201,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1274,GSM2159202,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1275,GSM2159203,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1276,GSM2159204,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1277,GSM2159205,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1278,GSM2159206,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1279,GSM2159207,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1280,GSM2159208,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1281,GSM2159209,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1282,GSM2159210,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1283,GSM2159211,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1284,GSM2159212,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1285,GSM2159213,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1286,GSM2159214,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1287,GSM2159215,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1288,GSM2159216,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1289,GSM2159217,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1290,GSM2159218,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1291,GSM2159219,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1292,GSM2159220,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1293,GSM2159221,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1294,GSM2159222,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1295,GSM2159223,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1296,GSM2159224,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1297,GSM2159225,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1298,GSM2159226,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1299,GSM2159227,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1300,GSM2159228,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1301,GSM2159229,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1302,GSM2159230,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1303,GSM2159231,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1304,GSM2159235,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1305,GSM2159238,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1306,GSM2159240,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1307,GSM2159243,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1308,GSM2159245,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1309,GSM2159248,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1310,GSM2159251,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1311,GSM2159254,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1312,GSM2159256,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1313,GSM2159258,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1314,GSM2159261,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1315,GSM2159263,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1316,GSM2159266,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1317,GSM2159269,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1318,GSM2159271,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1319,GSM2159274,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1320,GSM2159277,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1321,GSM2159279,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1322,GSM2159280,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1323,GSM2159281,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1324,GSM2159282,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1325,GSM2159283,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1326,GSM2159284,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1327,GSM2159285,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1328,GSM2159286,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1329,GSM2159287,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1330,GSM2159288,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1331,GSM2159289,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1332,GSM2159290,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1333,GSM2159291,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1334,GSM2159292,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1335,GSM2159293,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1336,GSM2159294,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1337,GSM2159295,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1338,GSM2159296,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1339,GSM2159297,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1340,GSM2159298,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1341,GSM2159299,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1342,GSM2159300,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1343,GSM2159301,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1344,GSM2159302,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1345,GSM2159303,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1346,GSM2159304,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1347,GSM2159305,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1348,GSM2159306,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1349,GSM2159307,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1350,GSM2159308,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1351,GSM2159309,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1352,GSM2159310,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1353,GSM2159311,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1354,GSM2159312,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1355,GSM2159313,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1356,GSM2159314,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1357,GSM2159315,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1358,GSM2159316,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1359,GSM2159317,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1360,GSM2159318,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1361,GSM2159319,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1362,GSM2159320,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1363,GSM2159321,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1364,GSM2159322,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1365,GSM2159323,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1366,GSM2159324,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1367,GSM2159325,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1368,GSM2159326,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1369,GSM2159327,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1370,GSM2159328,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1371,GSM2159329,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1372,GSM2159330,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1373,GSM2159331,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1374,GSM2159332,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1375,GSM2159333,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1376,GSM2159334,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1377,GSM2159335,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1378,GSM2159336,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1379,GSM2159337,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1380,GSM2159338,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1381,GSM2159339,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1382,GSM2159340,Pancreatic islets,T2D 5,T2D,42,C,M,alpha
+Sample_1383,GSM2159341,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1384,GSM2159342,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1385,GSM2159343,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1386,GSM2159344,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1387,GSM2159345,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1388,GSM2159346,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1389,GSM2159347,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1390,GSM2159348,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1391,GSM2159349,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1392,GSM2159350,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1393,GSM2159351,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1394,GSM2159352,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1395,GSM2159353,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1396,GSM2159354,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1397,GSM2159355,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1398,GSM2159356,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1399,GSM2159357,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1400,GSM2159358,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1401,GSM2159359,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1402,GSM2159360,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1403,GSM2159361,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1404,GSM2159362,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1405,GSM2159363,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1406,GSM2159364,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1407,GSM2159365,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1408,GSM2159366,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1409,GSM2159367,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1410,GSM2159368,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1411,GSM2159369,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1412,GSM2159370,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1413,GSM2159371,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1414,GSM2159372,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1415,GSM2159373,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1416,GSM2159374,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1417,GSM2159375,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1418,GSM2159376,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1419,GSM2159377,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1420,GSM2159378,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1421,GSM2159379,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1422,GSM2159380,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1423,GSM2159381,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1424,GSM2159382,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1425,GSM2159383,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1426,GSM2159384,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1427,GSM2159385,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1428,GSM2159386,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1429,GSM2159387,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1430,GSM2159388,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1431,GSM2159389,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1432,GSM2159390,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1433,GSM2159391,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1434,GSM2159392,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1435,GSM2159393,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1436,GSM2159394,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1437,GSM2159395,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1438,GSM2159396,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1439,GSM2159397,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1440,GSM2159398,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1441,GSM2159399,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1442,GSM2159400,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1443,GSM2159401,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1444,GSM2159402,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1445,GSM2159403,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1446,GSM2159404,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1447,GSM2159405,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1448,GSM2159406,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1449,GSM2159407,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1450,GSM2159408,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1451,GSM2159409,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1452,GSM2159410,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1453,GSM2159411,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1454,GSM2159412,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1455,GSM2159413,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1456,GSM2159414,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1457,GSM2159415,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1458,GSM2159416,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1459,GSM2159417,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1460,GSM2159418,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1461,GSM2159419,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1462,GSM2159420,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1463,GSM2159421,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1464,GSM2159422,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1465,GSM2159423,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1466,GSM2159424,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1467,GSM2159425,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1468,GSM2159426,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1469,GSM2159427,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1470,GSM2159428,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1471,GSM2159429,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1472,GSM2159430,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1473,GSM2159431,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1474,GSM2159432,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1475,GSM2159433,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1476,GSM2159434,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1477,GSM2159435,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1478,GSM2159436,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1479,GSM2159437,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1480,GSM2159438,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1481,GSM2159439,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1482,GSM2159440,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1483,GSM2159441,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1484,GSM2159442,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1485,GSM2159443,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1486,GSM2159444,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1487,GSM2159445,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1488,GSM2159446,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1489,GSM2159447,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1490,GSM2159448,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1491,GSM2159449,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1492,GSM2159450,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1493,GSM2159451,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1494,GSM2159452,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1495,GSM2159453,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1496,GSM2159454,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1497,GSM2159455,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1498,GSM2159456,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1499,GSM2159457,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1500,GSM2159458,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1501,GSM2159459,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1502,GSM2159460,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1503,GSM2159461,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1504,GSM2159462,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1505,GSM2159463,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1506,GSM2159464,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1507,GSM2159465,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1508,GSM2159466,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1509,GSM2159467,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1510,GSM2159468,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1511,GSM2159469,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1512,GSM2159470,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1513,GSM2159471,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1514,GSM2159472,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1515,GSM2159473,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1516,GSM2159474,Pancreatic islets,T2D 6,T2D,51,H,M,alpha
+Sample_1517,GSM2159475,Pancreatic islets,T2D 2,T2D,37,C,F,delta
+Sample_1518,GSM2159476,Pancreatic islets,T2D 2,T2D,37,C,F,delta
+Sample_1519,GSM2159477,Pancreatic islets,T2D 2,T2D,37,C,F,delta
+Sample_1520,GSM2159478,Pancreatic islets,T2D 3,T2D,55,C,F,delta
+Sample_1521,GSM2159479,Pancreatic islets,T2D 3,T2D,55,C,F,delta
+Sample_1522,GSM2159480,Pancreatic islets,T2D 1,T2D,57,AA,M,delta
+Sample_1523,GSM2159481,Pancreatic islets,T2D 1,T2D,57,AA,M,delta
+Sample_1524,GSM2159482,Pancreatic islets,T2D 1,T2D,57,AA,M,delta
+Sample_1525,GSM2159483,Pancreatic islets,T2D 3,T2D,55,C,F,delta
+Sample_1526,GSM2159484,Pancreatic islets,T2D 3,T2D,55,C,F,delta
+Sample_1527,GSM2159485,Pancreatic islets,T2D 4,T2D,41,H,F,delta
+Sample_1528,GSM2159486,Pancreatic islets,T2D 4,T2D,41,H,F,delta
+Sample_1529,GSM2159487,Pancreatic islets,T2D 4,T2D,41,H,F,delta
+Sample_1530,GSM2159488,Pancreatic islets,T2D 4,T2D,41,H,F,delta
+Sample_1531,GSM2159489,Pancreatic islets,T2D 4,T2D,41,H,F,delta
+Sample_1532,GSM2159490,Pancreatic islets,T2D 4,T2D,41,H,F,delta
+Sample_1533,GSM2159491,Pancreatic islets,T2D 4,T2D,41,H,F,delta
+Sample_1534,GSM2159492,Pancreatic islets,T2D 4,T2D,41,H,F,delta
+Sample_1535,GSM2159493,Pancreatic islets,T2D 1,T2D,57,AA,M,delta
+Sample_1536,GSM2159494,Pancreatic islets,T2D 2,T2D,37,C,F,delta
+Sample_1537,GSM2159495,Pancreatic islets,T2D 2,T2D,37,C,F,delta
+Sample_1538,GSM2159496,Pancreatic islets,T2D 5,T2D,42,C,M,delta
+Sample_1539,GSM2159497,Pancreatic islets,T2D 6,T2D,51,H,M,delta
+Sample_1540,GSM2159498,Pancreatic islets,T2D 6,T2D,51,H,M,delta
+Sample_1541,GSM2159499,Pancreatic islets,T2D 6,T2D,51,H,M,delta
+Sample_1542,GSM2159500,Pancreatic islets,T2D 6,T2D,51,H,M,delta
+Sample_1543,GSM2159501,Pancreatic islets,T2D 6,T2D,51,H,M,delta
+Sample_1544,GSM2159502,Pancreatic islets,T2D 6,T2D,51,H,M,delta
+Sample_1545,GSM2159503,Pancreatic islets,T2D 6,T2D,51,H,M,delta
+Sample_1546,GSM2159504,Pancreatic islets,T2D 6,T2D,51,H,M,delta
+Sample_1547,GSM2159505,Pancreatic islets,T2D 2,T2D,37,C,F,PP
+Sample_1548,GSM2159506,Pancreatic islets,T2D 2,T2D,37,C,F,PP
+Sample_1549,GSM2159507,Pancreatic islets,T2D 2,T2D,37,C,F,PP
+Sample_1550,GSM2159508,Pancreatic islets,T2D 2,T2D,37,C,F,PP
+Sample_1551,GSM2159509,Pancreatic islets,T2D 2,T2D,37,C,F,PP
+Sample_1552,GSM2159510,Pancreatic islets,T2D 2,T2D,37,C,F,PP
+Sample_1553,GSM2159511,Pancreatic islets,T2D 2,T2D,37,C,F,PP
+Sample_1554,GSM2159512,Pancreatic islets,T2D 2,T2D,37,C,F,PP
+Sample_1555,GSM2159513,Pancreatic islets,T2D 2,T2D,37,C,F,PP
+Sample_1556,GSM2159514,Pancreatic islets,T2D 3,T2D,55,C,F,PP
+Sample_1557,GSM2159515,Pancreatic islets,T2D 1,T2D,57,AA,M,PP
+Sample_1558,GSM2159516,Pancreatic islets,T2D 1,T2D,57,AA,M,PP
+Sample_1559,GSM2159517,Pancreatic islets,T2D 1,T2D,57,AA,M,PP
+Sample_1560,GSM2159518,Pancreatic islets,T2D 1,T2D,57,AA,M,PP
+Sample_1561,GSM2159519,Pancreatic islets,T2D 1,T2D,57,AA,M,PP
+Sample_1562,GSM2159520,Pancreatic islets,T2D 3,T2D,55,C,F,PP
+Sample_1563,GSM2159521,Pancreatic islets,T2D 3,T2D,55,C,F,PP
+Sample_1564,GSM2159522,Pancreatic islets,T2D 1,T2D,57,AA,M,PP
+Sample_1565,GSM2159523,Pancreatic islets,T2D 1,T2D,57,AA,M,PP
+Sample_1566,GSM2159524,Pancreatic islets,T2D 1,T2D,57,AA,M,PP
+Sample_1567,GSM2159525,Pancreatic islets,T2D 1,T2D,57,AA,M,PP
+Sample_1568,GSM2159526,Pancreatic islets,T2D 1,T2D,57,AA,M,PP
+Sample_1569,GSM2159527,Pancreatic islets,T2D 4,T2D,41,H,F,PP
+Sample_1570,GSM2159528,Pancreatic islets,T2D 4,T2D,41,H,F,PP
+Sample_1571,GSM2159529,Pancreatic islets,T2D 1,T2D,57,AA,M,PP
+Sample_1572,GSM2159530,Pancreatic islets,T2D 1,T2D,57,AA,M,PP
+Sample_1573,GSM2159531,Pancreatic islets,T2D 1,T2D,57,AA,M,PP
+Sample_1574,GSM2159532,Pancreatic islets,T2D 1,T2D,57,AA,M,PP
+Sample_1575,GSM2159533,Pancreatic islets,T2D 1,T2D,57,AA,M,PP
+Sample_1576,GSM2159534,Pancreatic islets,T2D 1,T2D,57,AA,M,PP
+Sample_1577,GSM2159535,Pancreatic islets,T2D 1,T2D,57,AA,M,PP
+Sample_1578,GSM2159536,Pancreatic islets,T2D 1,T2D,57,AA,M,PP
+Sample_1579,GSM2159537,Pancreatic islets,T2D 1,T2D,57,AA,M,PP
+Sample_1580,GSM2159538,Pancreatic islets,T2D 1,T2D,57,AA,M,PP
+Sample_1581,GSM2159539,Pancreatic islets,T2D 1,T2D,57,AA,M,PP
+Sample_1582,GSM2159540,Pancreatic islets,T2D 1,T2D,57,AA,M,PP
+Sample_1583,GSM2159541,Pancreatic islets,T2D 1,T2D,57,AA,M,PP
+Sample_1584,GSM2159542,Pancreatic islets,T2D 1,T2D,57,AA,M,PP
+Sample_1585,GSM2159543,Pancreatic islets,T2D 1,T2D,57,AA,M,PP
+Sample_1586,GSM2159544,Pancreatic islets,T2D 1,T2D,57,AA,M,PP
+Sample_1587,GSM2159545,Pancreatic islets,T2D 1,T2D,57,AA,M,PP
+Sample_1588,GSM2159546,Pancreatic islets,T2D 1,T2D,57,AA,M,PP
+Sample_1589,GSM2159547,Pancreatic islets,T2D 1,T2D,57,AA,M,PP
+Sample_1590,GSM2159548,Pancreatic islets,T2D 1,T2D,57,AA,M,PP
+Sample_1591,GSM2159549,Pancreatic islets,T2D 1,T2D,57,AA,M,PP
+Sample_1592,GSM2159550,Pancreatic islets,T2D 1,T2D,57,AA,M,PP
+Sample_1593,GSM2159551,Pancreatic islets,T2D 1,T2D,57,AA,M,PP
+Sample_1594,GSM2159552,Pancreatic islets,T2D 1,T2D,57,AA,M,PP
+Sample_1595,GSM2159553,Pancreatic islets,T2D 1,T2D,57,AA,M,PP
+Sample_1596,GSM2159554,Pancreatic islets,T2D 1,T2D,57,AA,M,PP
+Sample_1597,GSM2159555,Pancreatic islets,T2D 2,T2D,37,C,F,PP
+Sample_1598,GSM2159556,Pancreatic islets,T2D 5,T2D,42,C,M,PP
+Sample_1599,GSM2159557,Pancreatic islets,T2D 5,T2D,42,C,M,PP
+Sample_1600,GSM2159558,Pancreatic islets,T2D 6,T2D,51,H,M,PP

@@ -1,0 +1,145 @@
+Donor_ID,Condition,Number_of_Cells,Cell_Category,Mean_Log2_RPKM
+Non T2D 1,non-diabetic,5,Acinar,1.8160703776096934
+Non T2D 1,non-diabetic,5,Alpha_cell,5.182328735448075
+Non T2D 1,non-diabetic,5,Beta_cell,4.0131719446568805
+Non T2D 1,non-diabetic,5,Delta_cell,7.744646976838183
+Non T2D 1,non-diabetic,5,Ductal,2.6420146181117214
+Non T2D 1,non-diabetic,5,Endocrine_general,6.756877088546459
+Non T2D 1,non-diabetic,5,Endothelial,0.0
+Non T2D 1,non-diabetic,5,Fibroblast_stromal,0.0
+Non T2D 1,non-diabetic,5,Immune,0.5386529224493117
+Non T2D 10,non-diabetic,2,Acinar,4.438354736002107
+Non T2D 10,non-diabetic,2,Alpha_cell,2.5085518477060527
+Non T2D 10,non-diabetic,2,Beta_cell,5.871083669312304
+Non T2D 10,non-diabetic,2,Delta_cell,7.17869240070241
+Non T2D 10,non-diabetic,2,Ductal,1.204041318830939
+Non T2D 10,non-diabetic,2,Endocrine_general,6.683720609111996
+Non T2D 10,non-diabetic,2,Endothelial,0.0
+Non T2D 10,non-diabetic,2,Fibroblast_stromal,0.0
+Non T2D 10,non-diabetic,2,Immune,0.594169555998461
+Non T2D 11,non-diabetic,1,Acinar,4.2480528789881005
+Non T2D 11,non-diabetic,1,Alpha_cell,5.514915716655241
+Non T2D 11,non-diabetic,1,Beta_cell,5.583318595232832
+Non T2D 11,non-diabetic,1,Delta_cell,9.586439954621856
+Non T2D 11,non-diabetic,1,Ductal,1.3449442236089169
+Non T2D 11,non-diabetic,1,Endocrine_general,7.031868374185741
+Non T2D 11,non-diabetic,1,Endothelial,0.0
+Non T2D 11,non-diabetic,1,Fibroblast_stromal,0.0
+Non T2D 11,non-diabetic,1,Immune,0.0
+Non T2D 12,non-diabetic,2,Acinar,0.0
+Non T2D 12,non-diabetic,2,Alpha_cell,5.583541133507929
+Non T2D 12,non-diabetic,2,Beta_cell,4.192759332167245
+Non T2D 12,non-diabetic,2,Delta_cell,7.30031420595504
+Non T2D 12,non-diabetic,2,Ductal,1.647113457805606
+Non T2D 12,non-diabetic,2,Endocrine_general,6.307751935297262
+Non T2D 12,non-diabetic,2,Endothelial,0.0
+Non T2D 12,non-diabetic,2,Fibroblast_stromal,0.0144261151163177
+Non T2D 12,non-diabetic,2,Immune,0.0
+Non T2D 2,non-diabetic,2,Acinar,0.9446114727369609
+Non T2D 2,non-diabetic,2,Alpha_cell,2.5276137593733767
+Non T2D 2,non-diabetic,2,Beta_cell,4.9537595014077285
+Non T2D 2,non-diabetic,2,Delta_cell,7.501514417691522
+Non T2D 2,non-diabetic,2,Ductal,2.325602791622696
+Non T2D 2,non-diabetic,2,Endocrine_general,8.188527563546232
+Non T2D 2,non-diabetic,2,Endothelial,0.025611490604654247
+Non T2D 2,non-diabetic,2,Fibroblast_stromal,0.0
+Non T2D 2,non-diabetic,2,Immune,0.0
+Non T2D 3,non-diabetic,3,Acinar,0.0
+Non T2D 3,non-diabetic,3,Alpha_cell,4.358264237002618
+Non T2D 3,non-diabetic,3,Beta_cell,5.799847943686601
+Non T2D 3,non-diabetic,3,Delta_cell,9.11353458071203
+Non T2D 3,non-diabetic,3,Ductal,2.2224002968338086
+Non T2D 3,non-diabetic,3,Endocrine_general,7.005036695248238
+Non T2D 3,non-diabetic,3,Endothelial,0.0
+Non T2D 3,non-diabetic,3,Fibroblast_stromal,0.006316628427891525
+Non T2D 3,non-diabetic,3,Immune,0.4299566532612619
+Non T2D 5,non-diabetic,5,Acinar,0.03306680575769621
+Non T2D 5,non-diabetic,5,Alpha_cell,2.5162365298924656
+Non T2D 5,non-diabetic,5,Beta_cell,4.088967625617163
+Non T2D 5,non-diabetic,5,Delta_cell,8.372520308527534
+Non T2D 5,non-diabetic,5,Ductal,3.4527866463998587
+Non T2D 5,non-diabetic,5,Endocrine_general,6.195553949034114
+Non T2D 5,non-diabetic,5,Endothelial,0.0
+Non T2D 5,non-diabetic,5,Fibroblast_stromal,0.11743371854126256
+Non T2D 5,non-diabetic,5,Immune,0.11635968599814236
+Non T2D 6,non-diabetic,4,Acinar,1.0729432974582709
+Non T2D 6,non-diabetic,4,Alpha_cell,3.6945163862609447
+Non T2D 6,non-diabetic,4,Beta_cell,5.653719803656783
+Non T2D 6,non-diabetic,4,Delta_cell,8.491594443790666
+Non T2D 6,non-diabetic,4,Ductal,2.8443782527310026
+Non T2D 6,non-diabetic,4,Endocrine_general,6.004749323414147
+Non T2D 6,non-diabetic,4,Endothelial,0.032323284989286535
+Non T2D 6,non-diabetic,4,Fibroblast_stromal,0.04364885105159719
+Non T2D 6,non-diabetic,4,Immune,0.0
+Non T2D 8,non-diabetic,3,Acinar,1.6222605166275184
+Non T2D 8,non-diabetic,3,Alpha_cell,3.5581779842765613
+Non T2D 8,non-diabetic,3,Beta_cell,4.521564022716717
+Non T2D 8,non-diabetic,3,Delta_cell,9.212750405972171
+Non T2D 8,non-diabetic,3,Ductal,3.4099625152381456
+Non T2D 8,non-diabetic,3,Endocrine_general,7.634031427335801
+Non T2D 8,non-diabetic,3,Endothelial,0.3371522798862067
+Non T2D 8,non-diabetic,3,Fibroblast_stromal,0.0
+Non T2D 8,non-diabetic,3,Immune,0.0
+Non T2D 9,non-diabetic,1,Acinar,3.0230858343856846
+Non T2D 9,non-diabetic,1,Alpha_cell,5.244917907780256
+Non T2D 9,non-diabetic,1,Beta_cell,4.5028061643488275
+Non T2D 9,non-diabetic,1,Delta_cell,7.28063546300468
+Non T2D 9,non-diabetic,1,Ductal,1.1402801853940967
+Non T2D 9,non-diabetic,1,Endocrine_general,7.836160546655253
+Non T2D 9,non-diabetic,1,Endothelial,0.0
+Non T2D 9,non-diabetic,1,Fibroblast_stromal,0.0
+Non T2D 9,non-diabetic,1,Immune,0.459152727093484
+T2D 1,T2D,4,Acinar,1.5256964234519907
+T2D 1,T2D,4,Alpha_cell,3.880281377657134
+T2D 1,T2D,4,Beta_cell,2.496277123381748
+T2D 1,T2D,4,Delta_cell,7.727668805642059
+T2D 1,T2D,4,Ductal,1.5204097570705695
+T2D 1,T2D,4,Endocrine_general,5.075838729036791
+T2D 1,T2D,4,Endothelial,0.0
+T2D 1,T2D,4,Fibroblast_stromal,1.2753414206852078
+T2D 1,T2D,4,Immune,0.7956529785189935
+T2D 2,T2D,5,Acinar,3.2055851684789247
+T2D 2,T2D,5,Alpha_cell,4.341698916572096
+T2D 2,T2D,5,Beta_cell,4.811320170728352
+T2D 2,T2D,5,Delta_cell,8.603896376155037
+T2D 2,T2D,5,Ductal,2.07655259258828
+T2D 2,T2D,5,Endocrine_general,6.066588104369407
+T2D 2,T2D,5,Endothelial,0.0
+T2D 2,T2D,5,Fibroblast_stromal,0.0
+T2D 2,T2D,5,Immune,0.24247069293723653
+T2D 3,T2D,4,Acinar,4.066037642026159
+T2D 3,T2D,4,Alpha_cell,2.2765434295345632
+T2D 3,T2D,4,Beta_cell,4.5691108769968
+T2D 3,T2D,4,Delta_cell,7.185905827120347
+T2D 3,T2D,4,Ductal,3.1725144332094044
+T2D 3,T2D,4,Endocrine_general,4.3110233986478725
+T2D 3,T2D,4,Endothelial,0.0
+T2D 3,T2D,4,Fibroblast_stromal,1.3032986029044373
+T2D 3,T2D,4,Immune,0.5384175972207743
+T2D 4,T2D,8,Acinar,0.6860347875968863
+T2D 4,T2D,8,Alpha_cell,2.8984179426932553
+T2D 4,T2D,8,Beta_cell,4.0362672635019265
+T2D 4,T2D,8,Delta_cell,7.200010233204738
+T2D 4,T2D,8,Ductal,2.45055277639253
+T2D 4,T2D,8,Endocrine_general,7.13036288669435
+T2D 4,T2D,8,Endothelial,0.11032312167621794
+T2D 4,T2D,8,Fibroblast_stromal,0.7939845830168738
+T2D 4,T2D,8,Immune,0.25046819149189015
+T2D 5,T2D,1,Acinar,0.0
+T2D 5,T2D,1,Alpha_cell,3.4343349161733756
+T2D 5,T2D,1,Beta_cell,6.061287838217347
+T2D 5,T2D,1,Delta_cell,11.055390175262932
+T2D 5,T2D,1,Ductal,2.1861017010840986
+T2D 5,T2D,1,Endocrine_general,6.037708498099533
+T2D 5,T2D,1,Endothelial,0.0
+T2D 5,T2D,1,Fibroblast_stromal,0.4825477799398346
+T2D 5,T2D,1,Immune,0.0
+T2D 6,T2D,8,Acinar,0.5465165294420021
+T2D 6,T2D,8,Alpha_cell,3.0736591770543793
+T2D 6,T2D,8,Beta_cell,2.5290615902791447
+T2D 6,T2D,8,Delta_cell,6.950554636294743
+T2D 6,T2D,8,Ductal,1.5604256568096933
+T2D 6,T2D,8,Endocrine_general,4.8454507082403975
+T2D 6,T2D,8,Endothelial,0.5084300898913825
+T2D 6,T2D,8,Fibroblast_stromal,0.8638032203353558
+T2D 6,T2D,8,Immune,0.08876888197981546
